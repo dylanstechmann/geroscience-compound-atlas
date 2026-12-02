@@ -6,7 +6,7 @@ import argparse
 import sys
 from collections.abc import Sequence
 
-from atlas import settlement_004, settlement_005
+from atlas import settlement_004, settlement_005, settlement_006
 from atlas.chembl_join import run_phase2_pipeline
 from atlas.lookup import main as lookup_main
 from atlas.pipeline import run_phase1_pipeline
@@ -88,6 +88,34 @@ def main(argv: Sequence[str] | None = None) -> int:
     s05_check.add_argument("--scenario", default=str(settlement_005.DEFAULT_SCENARIO_PATH))
     s05_check.add_argument("--repo-root", default=str(settlement_005.REPO_ROOT))
 
+    # Subcommand: emit-settlement-006
+    s06_emit = subparsers.add_parser(
+        "emit-settlement-006",
+        help="Emit canonical settlement-006 operations-contribution/4 JSON",
+    )
+    s06_emit.add_argument("--out", default=str(settlement_006.DEFAULT_OUT_PATH))
+    s06_emit.add_argument("--scenario", default=str(settlement_006.DEFAULT_SCENARIO_PATH))
+    s06_emit.add_argument("--repo-root", default=str(settlement_006.REPO_ROOT))
+
+    # Subcommand: export-s3-worksheet
+    s06_ws = subparsers.add_parser(
+        "export-s3-worksheet",
+        help="Emit non-authorizing settlement-006 owner-s3-adjudication-worksheet/1 JSON",
+    )
+    s06_ws.add_argument("--out", default=str(settlement_006.DEFAULT_WORKSHEET_PATH))
+    s06_ws.add_argument("--scenario", default=str(settlement_006.DEFAULT_SCENARIO_PATH))
+    s06_ws.add_argument("--repo-root", default=str(settlement_006.REPO_ROOT))
+
+    # Subcommand: check-settlement-006
+    s06_check = subparsers.add_parser(
+        "check-settlement-006",
+        help="Verify pinned settlement-006 scenario, dossiers, calibration audit, contribution, and S3 worksheet",
+    )
+    s06_check.add_argument("--out", default=str(settlement_006.DEFAULT_OUT_PATH))
+    s06_check.add_argument("--worksheet", default=str(settlement_006.DEFAULT_WORKSHEET_PATH))
+    s06_check.add_argument("--scenario", default=str(settlement_006.DEFAULT_SCENARIO_PATH))
+    s06_check.add_argument("--repo-root", default=str(settlement_006.REPO_ROOT))
+
     args = parser.parse_args(argv)
 
     if args.command == "lookup":
@@ -139,6 +167,28 @@ def main(argv: Sequence[str] | None = None) -> int:
         return settlement_005.main([
             "check",
             "--out", args.out,
+            "--scenario", args.scenario,
+            "--repo-root", args.repo_root,
+        ])
+    elif args.command == "emit-settlement-006":
+        return settlement_006.main([
+            "emit-settlement-006",
+            "--out", args.out,
+            "--scenario", args.scenario,
+            "--repo-root", args.repo_root,
+        ])
+    elif args.command == "export-s3-worksheet":
+        return settlement_006.main([
+            "export-s3-worksheet",
+            "--out", args.out,
+            "--scenario", args.scenario,
+            "--repo-root", args.repo_root,
+        ])
+    elif args.command == "check-settlement-006":
+        return settlement_006.main([
+            "check",
+            "--out", args.out,
+            "--worksheet", args.worksheet,
             "--scenario", args.scenario,
             "--repo-root", args.repo_root,
         ])
