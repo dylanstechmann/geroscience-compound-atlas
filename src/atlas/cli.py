@@ -6,7 +6,7 @@ import argparse
 import sys
 from collections.abc import Sequence
 
-from atlas import settlement_004
+from atlas import settlement_004, settlement_005
 from atlas.chembl_join import run_phase2_pipeline
 from atlas.lookup import main as lookup_main
 from atlas.pipeline import run_phase1_pipeline
@@ -70,6 +70,24 @@ def main(argv: Sequence[str] | None = None) -> int:
     s04_check.add_argument("--scenario", default=str(settlement_004.DEFAULT_SCENARIO_PATH))
     s04_check.add_argument("--repo-root", default=str(settlement_004.REPO_ROOT))
 
+    # Subcommand: emit-settlement-005
+    s05_emit = subparsers.add_parser(
+        "emit-settlement-005",
+        help="Emit canonical settlement-005 operations-contribution/3 JSON",
+    )
+    s05_emit.add_argument("--out", default=str(settlement_005.DEFAULT_OUT_PATH))
+    s05_emit.add_argument("--scenario", default=str(settlement_005.DEFAULT_SCENARIO_PATH))
+    s05_emit.add_argument("--repo-root", default=str(settlement_005.REPO_ROOT))
+
+    # Subcommand: check-settlement-005
+    s05_check = subparsers.add_parser(
+        "check-settlement-005",
+        help="Verify pinned settlement-005 scenario, dossiers, contribution bytes, and repo source_refs",
+    )
+    s05_check.add_argument("--out", default=str(settlement_005.DEFAULT_OUT_PATH))
+    s05_check.add_argument("--scenario", default=str(settlement_005.DEFAULT_SCENARIO_PATH))
+    s05_check.add_argument("--repo-root", default=str(settlement_005.REPO_ROOT))
+
     args = parser.parse_args(argv)
 
     if args.command == "lookup":
@@ -105,6 +123,20 @@ def main(argv: Sequence[str] | None = None) -> int:
         ])
     elif args.command == "check-settlement-004":
         return settlement_004.main([
+            "check",
+            "--out", args.out,
+            "--scenario", args.scenario,
+            "--repo-root", args.repo_root,
+        ])
+    elif args.command == "emit-settlement-005":
+        return settlement_005.main([
+            "emit-settlement-005",
+            "--out", args.out,
+            "--scenario", args.scenario,
+            "--repo-root", args.repo_root,
+        ])
+    elif args.command == "check-settlement-005":
+        return settlement_005.main([
             "check",
             "--out", args.out,
             "--scenario", args.scenario,

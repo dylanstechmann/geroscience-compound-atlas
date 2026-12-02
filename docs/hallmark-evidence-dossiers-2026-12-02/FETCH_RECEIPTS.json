@@ -1,0 +1,1125 @@
+{
+  "disclaimer": "AI-assisted personal hobby and learning primary-source fetch receipts for geroscience-compound-atlas (settlement-005). All metadata and abstract excerpts were retrieved live from NCBI PubMed E-utilities without modifying data/curated/curated_evidence.csv or src/atlas/data/citation_audit.json. Not a formulary, dosing/cycle/vendor/stacking guide, or medical recommender; owner review pending.",
+  "pmc_fulltext_checks": [
+    {
+      "http_status": 200,
+      "pmcid": "PMC4076149",
+      "pmid": "24360282",
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC4076149&retmode=xml",
+      "raw_xml_bytes": 136976,
+      "receipt_sha256": "a01b61bfea406624360aeb6f69a997b96d3fe05fe1964f88eb0358a697768a2c",
+      "source_row_line": 37,
+      "verified_finding": "Full text confirms 1-week intraperitoneal NMN administration in 22-month-old mice restored biochemical OXPHOS gene expression, ATP content, and oxidative fiber markers in gastrocnemius skeletal muscle, while explicitly reporting no observed improvement in muscle strength (data not shown) and no lifespan test."
+    }
+  ],
+  "rate_limit_policy": "<= 2 requests/second (0.55-0.60s interval) with explicit User-Agent header",
+  "receipt_count": 42,
+  "receipts": [
+    {
+      "abstract_excerpt": "NF-kappa B plays a critical role in the transcriptional regulation of proinflammatory gene expression in various cells. Cytokine-mediated activation of NF-kappa B requires activation of various kinases, which ultimately leads to the phosphorylation and degradation of I kappa B, the NF-kappa B cytoplasmic inhibitor. The food derivative...",
+      "author_count": 7,
+      "authors": [
+        "Jobin C",
+        "Bradham CA",
+        "Russo MP",
+        "Juma B",
+        "Narula AS"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/10477620/",
+      "doi": "",
+      "http_status": 200,
+      "journal": "J Immunol",
+      "pmcid": "",
+      "pmid": "10477620",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, P.H.S."
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=10477620&retmode=xml",
+      "raw_xml_bytes": 11545,
+      "receipt_sha256": "e30e3b41071bd921edb66ab56f20005da16be76a9fb178b5f9241d28d454d350",
+      "title": "Curcumin blocks cytokine-mediated NF-kappa B activation and proinflammatory gene expression by inhibiting inhibitory factor I-kappa B kinase activity.",
+      "year": 1999
+    },
+    {
+      "abstract_excerpt": "Telomerase transgenics are an important tool to assess the role of telomerase in cancer, as well as to evaluate the potential use of telomerase for gene therapy of age-associated diseases. Here, we have targeted the expression of the catalytic component of mouse telomerase, mTERT, to basal keratinocytes using the bovine keratin 5...",
+      "author_count": 7,
+      "authors": [
+        "González-Suárez E",
+        "Samper E",
+        "Ramírez A",
+        "Flores JM",
+        "Martín-Caballero J"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/11387197/",
+      "doi": "10.1093/emboj/20.11.2619",
+      "http_status": 200,
+      "journal": "EMBO J",
+      "pmcid": "PMC125492",
+      "pmid": "11387197",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11387197&retmode=xml",
+      "raw_xml_bytes": 24841,
+      "receipt_sha256": "f936473bd94477c2847e101aa23798b72d3f386e4414e97580151d8a6df7816d",
+      "title": "Increased epidermal tumors and increased skin wound healing in transgenic mice overexpressing the catalytic subunit of telomerase, mTERT, in basal keratinocytes.",
+      "year": 2001
+    },
+    {
+      "abstract_excerpt": "Telomerase is up-regulated in the vast majority of human cancers and serves to halt the progressive telomere shortening that ultimately blocks would-be cancer cells from achieving a full malignant phenotype. In contrast to humans, the laboratory mouse possesses long telomeres and, even in early generation telomerase-deficient mice, the...",
+      "author_count": 11,
+      "authors": [
+        "Artandi SE",
+        "Alson S",
+        "Tietze MK",
+        "Sharpless NE",
+        "Ye S"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/12034875/",
+      "doi": "10.1073/pnas.112515399",
+      "http_status": 200,
+      "journal": "Proc Natl Acad Sci U S A",
+      "pmcid": "PMC123043",
+      "pmid": "12034875",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, P.H.S."
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12034875&retmode=xml",
+      "raw_xml_bytes": 18083,
+      "receipt_sha256": "3f4205cfa1aa7339e7159a054538087c0779c03b649ce3bb95cfa049fba2c5b7",
+      "title": "Constitutive telomerase expression promotes mammary carcinomas in aging mice.",
+      "year": 2002
+    },
+    {
+      "abstract_excerpt": "Addition of Epithalon peptide in telomerase-negative human fetal fibroblast culture induced expression of the catalytical subunit, enzymatic activity of telomerase, and telomere elongation, which can be due to reactivation of telomerase gene in somatic cells and indicates the possibility of prolonging life span of a cell population and...",
+      "author_count": 3,
+      "authors": [
+        "Khavinson VKh",
+        "Bondarev IE",
+        "Butyugov AA"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/12937682/",
+      "doi": "10.1023/a:1025493705728",
+      "http_status": 200,
+      "journal": "Bull Exp Biol Med",
+      "pmcid": "",
+      "pmid": "12937682",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12937682&retmode=xml",
+      "raw_xml_bytes": 5265,
+      "receipt_sha256": "b7846b60afe6b56c922b2a97667d1ce14c8febfdcd76bdecb70df1b8c5cbffc2",
+      "title": "Epithalon peptide induces telomerase activity and telomere elongation in human somatic cells.",
+      "year": 2003
+    },
+    {
+      "abstract_excerpt": "From the age of 3 months until their natural deaths, female outbred Swiss-derived SHR mice were subcutaneously injected on 5 consecutive days every month with 0.1 ml of normal saline (control) or with 1.0 microg/mouse (approximately 30-40 microg/kg) of tetrapeptide Epitalon (Ala-Glu-Asp-Gly) dissolved in 0.1 ml saline. There were 54 mice...",
+      "author_count": 9,
+      "authors": [
+        "Anisimov VN",
+        "Khavinson VKh",
+        "Popovich IG",
+        "Zabezhinski MA",
+        "Alimova IN"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/14501183/",
+      "doi": "10.1023/a:1025114230714",
+      "http_status": 200,
+      "journal": "Biogerontology",
+      "pmcid": "",
+      "pmid": "14501183",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=14501183&retmode=xml",
+      "raw_xml_bytes": 7006,
+      "receipt_sha256": "2de7acf2d047d9ea4e15eb6e0e84c25acbb1e427d7ffce5eee890adddc8f9b3f",
+      "title": "Effect of Epitalon on biomarkers of aging, life span and spontaneous tumor incidence in female Swiss-derived SHR mice.",
+      "year": 2003
+    },
+    {
+      "abstract_excerpt": "Huntington disease is one of nine inherited neurodegenerative disorders caused by a polyglutamine tract expansion. Expanded polyglutamine proteins accumulate abnormally in intracellular aggregates. Here we show that mammalian target of rapamycin (mTOR) is sequestered in polyglutamine aggregates in cell models, transgenic mice and human...",
+      "author_count": 11,
+      "authors": [
+        "Ravikumar B",
+        "Vacher C",
+        "Berger Z",
+        "Davies JE",
+        "Luo S"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/15146184/",
+      "doi": "10.1038/ng1362",
+      "http_status": 200,
+      "journal": "Nat Genet",
+      "pmcid": "",
+      "pmid": "15146184",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15146184&retmode=xml",
+      "raw_xml_bytes": 10333,
+      "receipt_sha256": "b16f33183fe27c38e454e7a813ff584ff6f120847a73489e537998b008800dc7",
+      "title": "Inhibition of mTOR induces autophagy and reduces toxicity of polyglutamine expansions in fly and mouse models of Huntington disease.",
+      "year": 2004
+    },
+    {
+      "abstract_excerpt": "The Randle cycle, which has been invoked to explain the reciprocal relationship between fatty acid oxidation and glucose oxidation, has long been implicated as a potential mechanism for hyperglycemia and type 2 diabetes mellitus (T2DM). Now genetic, functional genomic, and transgenic approaches have identified PPARgamma coactivators...",
+      "author_count": 2,
+      "authors": [
+        "Shuldiner AR",
+        "McLenithan JC"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/15545992/",
+      "doi": "10.1172/JCI23586",
+      "http_status": 200,
+      "journal": "J Clin Invest",
+      "pmcid": "PMC525752",
+      "pmid": "15545992",
+      "publication_types": [
+        "Comment",
+        "Journal Article"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15545992&retmode=xml",
+      "raw_xml_bytes": 17283,
+      "receipt_sha256": "05b55c3a15affa04665b6ec0b13383bb960c768fbaa2a41be8df08178e914dc9",
+      "title": "Genes and pathophysiology of type 2 diabetes: more than just the Randle cycle all over again.",
+      "year": 2004
+    },
+    {
+      "abstract_excerpt": "Berberine has been shown to have antidiabetic properties, although its mode of action is not known. Here, we have investigated the metabolic effects of berberine in two animal models of insulin resistance and in insulin-responsive cell lines. Berberine reduced body weight and caused a significant improvement in glucose tolerance without...",
+      "author_count": 15,
+      "authors": [
+        "Lee YS",
+        "Kim WS",
+        "Kim KH",
+        "Yoon MJ",
+        "Cho HJ"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/16873688/",
+      "doi": "10.2337/db06-0006",
+      "http_status": 200,
+      "journal": "Diabetes",
+      "pmcid": "",
+      "pmid": "16873688",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16873688&retmode=xml",
+      "raw_xml_bytes": 11045,
+      "receipt_sha256": "b8f8e32b14425981b12460da94f39f01d364334cb9a305fbeddc0745d976925f",
+      "title": "Berberine, a natural plant product, activates AMP-activated protein kinase with beneficial metabolic effects in diabetic and insulin-resistant states.",
+      "year": 2006
+    },
+    {
+      "abstract_excerpt": "Kinase inhibitors are a new class of therapeutics with a propensity to inhibit multiple targets. The biological consequences of multi-kinase activity are poorly defined, and an important step toward understanding the relationship between selectivity, efficacy and safety is the exploration of how inhibitors interact with the human kinome....",
+      "author_count": 21,
+      "authors": [
+        "Karaman MW",
+        "Herrgard S",
+        "Treiber DK",
+        "Gallant P",
+        "Atteridge CE"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/18183025/",
+      "doi": "10.1038/nbt1358",
+      "http_status": 200,
+      "journal": "Nat Biotechnol",
+      "pmcid": "",
+      "pmid": "18183025",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18183025&retmode=xml",
+      "raw_xml_bytes": 7417,
+      "receipt_sha256": "501b85a9305209b83275f899423f38ea1eea9de0adabf8eec15547280e381547",
+      "title": "A quantitative analysis of kinase inhibitor selectivity.",
+      "year": 2008
+    },
+    {
+      "abstract_excerpt": "OBJECTIVE: Berberine (BBR) activates AMP-activated protein kinase (AMPK) and improves insulin sensitivity in rodent models of insulin resistance. We investigated the mechanism of activation of AMPK by BBR and explored whether derivatization of BBR could improve its in vivo efficacy. RESEARCH DESIGN AND METHODS: AMPK phosphorylation was...",
+      "author_count": 13,
+      "authors": [
+        "Turner N",
+        "Li JY",
+        "Gosby A",
+        "To SW",
+        "Cheng Z"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/18285556/",
+      "doi": "10.2337/db07-1552",
+      "http_status": 200,
+      "journal": "Diabetes",
+      "pmcid": "",
+      "pmid": "18285556",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18285556&retmode=xml",
+      "raw_xml_bytes": 8964,
+      "receipt_sha256": "54ea0eddad05452bfa0aa3c910536cc18540f890ed627ca307a4a0815f568c86",
+      "title": "Berberine and its more biologically available derivative, dihydroberberine, inhibit mitochondrial respiratory complex I: a mechanism for the action of berberine to activate AMP-activated protein kinase and improve insulin action.",
+      "year": 2008
+    },
+    {
+      "abstract_excerpt": "Overexpression of the prosurvival Bcl-2 family members (Bcl-2, Bcl-xL, and Mcl-1) is commonly associated with tumor maintenance, progression, and chemoresistance. We previously reported the discovery of ABT-737, a potent, small-molecule Bcl-2 family protein inhibitor. A major limitation of ABT-737 is that it is not orally bioavailable...",
+      "author_count": 18,
+      "authors": [
+        "Tse C",
+        "Shoemaker AR",
+        "Adickes J",
+        "Anderson MG",
+        "Chen J"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/18451170/",
+      "doi": "10.1158/0008-5472.CAN-07-5836",
+      "http_status": 200,
+      "journal": "Cancer Res",
+      "pmcid": "",
+      "pmid": "18451170",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18451170&retmode=xml",
+      "raw_xml_bytes": 11394,
+      "receipt_sha256": "770e33cc14479f8a6a9543ac11a147ed86fd7005ebe64e43db302fa5ccf1f7c8",
+      "title": "ABT-263: a potent and orally bioavailable Bcl-2 family inhibitor.",
+      "year": 2008
+    },
+    {
+      "abstract_excerpt": "Chronic inflammation is a pathological condition characterized by continued active inflammation response and tissue destruction. Many of the immune cells including macrophages, neutrophils and eosinophils are involved directly or by production of inflammatory cytokine production in pathology of chronic inflammation. From literatures, it...",
+      "author_count": 3,
+      "authors": [
+        "Khansari N",
+        "Shakiba Y",
+        "Mahmoudi M"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/19149749/",
+      "doi": "10.2174/187221309787158371",
+      "http_status": 200,
+      "journal": "Recent Pat Inflamm Allergy Drug Discov",
+      "pmcid": "",
+      "pmid": "19149749",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19149749&retmode=xml",
+      "raw_xml_bytes": 6193,
+      "receipt_sha256": "ad6ae7d2a3d8d265128fb5b37af39c02ae2c6f0f95ab752d7e8012ce16293e1d",
+      "title": "Chronic inflammation and oxidative stress as a major cause of age-related diseases and cancer.",
+      "year": 2009
+    },
+    {
+      "abstract_excerpt": "Age-related declines in hematopoietic stem cell (HSC) function may contribute to anemia, poor response to vaccination, and tumorigenesis. Here, we show that mammalian target of rapamycin (mTOR) activity is increased in HSCs from old mice compared to those from young mice. mTOR activation through conditional deletion of Tsc1 in the HSCs...",
+      "author_count": 4,
+      "authors": [
+        "Chen C",
+        "Liu Y",
+        "Liu Y",
+        "Zheng P"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/19934433/",
+      "doi": "10.1126/scisignal.2000559",
+      "http_status": 200,
+      "journal": "Sci Signal",
+      "pmcid": "PMC4020596",
+      "pmid": "19934433",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19934433&retmode=xml",
+      "raw_xml_bytes": 17259,
+      "receipt_sha256": "d79712e47c9ec269e00fdc89498ee1dc3af416b4f95d86c7e203c5165d4bda92",
+      "title": "mTOR regulation and therapeutic rejuvenation of aging hematopoietic stem cells.",
+      "year": 2009
+    },
+    {
+      "abstract_excerpt": "BACKGROUND: Reduced TOR signaling has been shown to significantly increase lifespan in a variety of organisms [1], [2], [3], [4]. It was recently demonstrated that long-term treatment with rapamycin, an inhibitor of the mTOR pathway[5], or ablation of the mTOR target p70S6K[6] extends lifespan in mice, possibly by delaying aging. Whether...",
+      "author_count": 9,
+      "authors": [
+        "Spilman P",
+        "Podlutskaya N",
+        "Hart MJ",
+        "Debnath J",
+        "Gorostiza O"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/20376313/",
+      "doi": "10.1371/journal.pone.0009979",
+      "http_status": 200,
+      "journal": "PLoS One",
+      "pmcid": "PMC2848616",
+      "pmid": "20376313",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=20376313&retmode=xml",
+      "raw_xml_bytes": 25422,
+      "receipt_sha256": "d93440c1d6ac77efc72d794c368f68c1f46600fc5f43ceca559c3af8702a78d1",
+      "title": "Inhibition of mTOR by rapamycin abolishes cognitive deficits and reduces amyloid-beta levels in a mouse model of Alzheimer's disease.",
+      "year": 2010
+    },
+    {
+      "abstract_excerpt": "Autophagy is a process by which components of the cell are degraded to maintain essential activity and viability in response to nutrient limitation. Extensive genetic studies have shown that the yeast ATG1 kinase has an essential role in autophagy induction. Furthermore, autophagy is promoted by AMP activated protein kinase (AMPK), which...",
+      "author_count": 4,
+      "authors": [
+        "Kim J",
+        "Kundu M",
+        "Viollet B",
+        "Guan KL"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/21258367/",
+      "doi": "10.1038/ncb2152",
+      "http_status": 200,
+      "journal": "Nat Cell Biol",
+      "pmcid": "PMC3987946",
+      "pmid": "21258367",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=21258367&retmode=xml",
+      "raw_xml_bytes": 23053,
+      "receipt_sha256": "23f8befd17dae036ca4a6078529b64b63873162741105e9392569f933e88c2a4",
+      "title": "AMPK and mTOR regulate autophagy through direct phosphorylation of Ulk1.",
+      "year": 2011
+    },
+    {
+      "abstract_excerpt": "Previous studies have shown that inducing autophagy ameliorates early cognitive deficits associated with the build-up of soluble amyloid-β (Aβ). However, the effects of inducing autophagy on plaques and tangles are yet to be determined. While soluble Aβ and tau represent toxic species in Alzheimer's disease (AD) pathogenesis, there is...",
+      "author_count": 4,
+      "authors": [
+        "Majumder S",
+        "Richardson A",
+        "Strong R",
+        "Oddo S"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/21980451/",
+      "doi": "10.1371/journal.pone.0025416",
+      "http_status": 200,
+      "journal": "PLoS One",
+      "pmcid": "PMC3182203",
+      "pmid": "21980451",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=21980451&retmode=xml",
+      "raw_xml_bytes": 38689,
+      "receipt_sha256": "8dd10600dd88f8faf6bac9b9e508b0526e53ccb0cb8d53ab3bf9dfe4b8f9ad6c",
+      "title": "Inducing autophagy by rapamycin before, but not after, the formation of plaques and tangles ameliorates cognitive deficits.",
+      "year": 2011
+    },
+    {
+      "abstract_excerpt": "A major goal in aging research is to improve health during aging. In the case of mice, genetic manipulations that shorten or lengthen telomeres result, respectively, in decreased or increased longevity. Based on this, we have tested the effects of a telomerase gene therapy in adult (1 year of age) and old (2 years of age) mice. Treatment...",
+      "author_count": 7,
+      "authors": [
+        "Bernardes de Jesus B",
+        "Vera E",
+        "Schneeberger K",
+        "Tejera AM",
+        "Ayuso E"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/22585399/",
+      "doi": "10.1002/emmm.201200245",
+      "http_status": 200,
+      "journal": "EMBO Mol Med",
+      "pmcid": "PMC3494070",
+      "pmid": "22585399",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22585399&retmode=xml",
+      "raw_xml_bytes": 33915,
+      "receipt_sha256": "25d468e29b298c65b2829ce4457cae15ba0c5bdf86bddf115e7c5df4fd97760b",
+      "title": "Telomerase gene therapy in adult and old mice delays aging and increases longevity without increasing cancer.",
+      "year": 2012
+    },
+    {
+      "abstract_excerpt": "We show that the antidiabetic drug metformin inhibits the expression of genes coding for multiple inflammatory cytokines seen during cellular senescence. Conditioned medium (CM) from senescent cells stimulates the growth of prostate cancer cells but treatment of senescent cells with metformin inhibited this effect. Bioinformatic analysis...",
+      "author_count": 9,
+      "authors": [
+        "Moiseeva O",
+        "Deschênes-Simard X",
+        "St-Germain E",
+        "Igelmann S",
+        "Huot G"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/23521863/",
+      "doi": "10.1111/acel.12075",
+      "http_status": 200,
+      "journal": "Aging Cell",
+      "pmcid": "",
+      "pmid": "23521863",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23521863&retmode=xml",
+      "raw_xml_bytes": 10332,
+      "receipt_sha256": "c53f450a9c7d59fdbca20678dfb32686affc81db60193b79a0eead1cb006d16c",
+      "title": "Metformin inhibits the senescence-associated secretory phenotype by interfering with IKK/NF-κB activation.",
+      "year": 2013
+    },
+    {
+      "abstract_excerpt": "Reprogramming of adult cells to generate induced pluripotent stem cells (iPS cells) has opened new therapeutic opportunities; however, little is known about the possibility of in vivo reprogramming within tissues. Here we show that transitory induction of the four factors Oct4, Sox2, Klf4 and c-Myc in mice results in teratomas emerging...",
+      "author_count": 13,
+      "authors": [
+        "Abad M",
+        "Mosteiro L",
+        "Pantoja C",
+        "Cañamero M",
+        "Rayon T"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24025773/",
+      "doi": "10.1038/nature12586",
+      "http_status": 200,
+      "journal": "Nature",
+      "pmcid": "",
+      "pmid": "24025773",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24025773&retmode=xml",
+      "raw_xml_bytes": 19738,
+      "receipt_sha256": "af7cb1131a948d76fe21b1ce8c3c7d95aa8c1142d57eeaa5c8f76524b253643e",
+      "title": "Reprogramming in vivo produces teratomas and iPS cells with totipotency features.",
+      "year": 2013
+    },
+    {
+      "abstract_excerpt": "Ever since eukaryotes subsumed the bacterial ancestor of mitochondria, the nuclear and mitochondrial genomes have had to closely coordinate their activities, as each encode different subunits of the oxidative phosphorylation (OXPHOS) system. Mitochondrial dysfunction is a hallmark of aging, but its causes are debated. We show that...",
+      "author_count": 17,
+      "authors": [
+        "Gomes AP",
+        "Price NL",
+        "Ling AJ",
+        "Moslehi JJ",
+        "Montgomery MK"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24360282/",
+      "doi": "10.1016/j.cell.2013.11.037",
+      "http_status": 200,
+      "journal": "Cell",
+      "pmcid": "PMC4076149",
+      "pmid": "24360282",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24360282&retmode=xml",
+      "raw_xml_bytes": 33428,
+      "receipt_sha256": "79b753d961a00efa13efecec7d325782e178af0a7fd65ab565d22f2b209155f7",
+      "title": "Declining NAD(+) induces a pseudohypoxic state disrupting nuclear-mitochondrial communication during aging.",
+      "year": 2013
+    },
+    {
+      "abstract_excerpt": "Telomere length measurement is an essential test for the diagnosis of telomeropathies, which are caused by excessive telomere erosion. Commonly used methods are terminal restriction fragment (TRF) analysis by Southern blot, fluorescence in situ hybridization coupled with flow cytometry (flow-FISH), and quantitative PCR (qPCR). Although...",
+      "author_count": 5,
+      "authors": [
+        "Gutierrez-Rodrigues F",
+        "Santana-Lemos BA",
+        "Scheucher PS",
+        "Alves-Paiva RM",
+        "Calado RT"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25409313/",
+      "doi": "10.1371/journal.pone.0113747",
+      "http_status": 200,
+      "journal": "PLoS One",
+      "pmcid": "PMC4237503",
+      "pmid": "25409313",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25409313&retmode=xml",
+      "raw_xml_bytes": 21146,
+      "receipt_sha256": "cfdb209d2599bf9963a1b2f37e75803a073d902174e83fbe0747d0821dcc2d8d",
+      "title": "Direct comparison of flow-FISH and qPCR as diagnostic tests for telomere length measurement in humans.",
+      "year": 2014
+    },
+    {
+      "abstract_excerpt": "Several natural compounds found in health-related food items can inhibit acetyltransferases as they induce autophagy. Here we show that this applies to anacardic acid, curcumin, garcinol and spermidine, all of which reduce the acetylation level of cultured human cells as they induce signs of increased autophagic flux (such as the...",
+      "author_count": 11,
+      "authors": [
+        "Pietrocola F",
+        "Lachkar S",
+        "Enot DP",
+        "Niso-Santano M",
+        "Bravo-San Pedro JM"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25526088/",
+      "doi": "10.1038/cdd.2014.215",
+      "http_status": 200,
+      "journal": "Cell Death Differ",
+      "pmcid": "PMC4326581",
+      "pmid": "25526088",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25526088&retmode=xml",
+      "raw_xml_bytes": 23264,
+      "receipt_sha256": "62e4c16430e85ec72ffa6cbb404b0bedadfd9a222bac87f1b1550dfdf6411600",
+      "title": "Spermidine induces autophagy by inhibiting the acetyltransferase EP300.",
+      "year": 2015
+    },
+    {
+      "abstract_excerpt": "The healthspan of mice is enhanced by killing senescent cells using a transgenic suicide gene. Achieving the same using small molecules would have a tremendous impact on quality of life and the burden of age-related chronic diseases. Here, we describe the rationale for identification and validation of a new class of drugs termed...",
+      "author_count": 33,
+      "authors": [
+        "Zhu Y",
+        "Tchkonia T",
+        "Pirtskhalava T",
+        "Gower AC",
+        "Ding H"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25754370/",
+      "doi": "10.1111/acel.12344",
+      "http_status": 200,
+      "journal": "Aging Cell",
+      "pmcid": "PMC4531078",
+      "pmid": "25754370",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25754370&retmode=xml",
+      "raw_xml_bytes": 47705,
+      "receipt_sha256": "387a2da188578fe52a2827675e2bc9958c76f05371099f828451dbeeb9067ff4",
+      "title": "The Achilles' heel of senescent cells: from transcriptome to senolytic drugs.",
+      "year": 2015
+    },
+    {
+      "abstract_excerpt": "Identifying the molecular mechanisms that underlie aging and their pharmacological manipulation are key aims for improving lifelong human health. Here, we identify a critical role for Ras-Erk-ETS signaling in aging in Drosophila. We show that inhibition of Ras is sufficient for lifespan extension downstream of reduced insulin/IGF-1 (IIS)...",
+      "author_count": 6,
+      "authors": [
+        "Slack C",
+        "Alic N",
+        "Foley A",
+        "Cabecinha M",
+        "Hoddinott MP"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26119340/",
+      "doi": "10.1016/j.cell.2015.06.023",
+      "http_status": 200,
+      "journal": "Cell",
+      "pmcid": "PMC4518474",
+      "pmid": "26119340",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26119340&retmode=xml",
+      "raw_xml_bytes": 29196,
+      "receipt_sha256": "30fc758c23cf56a52b62916992028fb607b77e9605b949c0f4f49fabe39ccc8b",
+      "title": "The Ras-Erk-ETS-Signaling Pathway Is a Drug Target for Longevity.",
+      "year": 2015
+    },
+    {
+      "abstract_excerpt": "The TOR (target of rapamycin) kinase limits longevity by poorly understood mechanisms. Rapamycin suppresses the mammalian TORC1 complex, which regulates translation, and extends lifespan in diverse species, including mice. We show that rapamycin selectively blunts the pro-inflammatory phenotype of senescent cells. Cellular senescence...",
+      "author_count": 21,
+      "authors": [
+        "Laberge RM",
+        "Sun Y",
+        "Orjalo AV",
+        "Patil CK",
+        "Freund A"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26147250/",
+      "doi": "10.1038/ncb3195",
+      "http_status": 200,
+      "journal": "Nat Cell Biol",
+      "pmcid": "PMC4691706",
+      "pmid": "26147250",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26147250&retmode=xml",
+      "raw_xml_bytes": 41629,
+      "receipt_sha256": "ef8055aaa469cb9ea5f374dce37e9fb9b2f507e4e0f63bc742ee40f3b64a40e5",
+      "title": "MTOR regulates the pro-tumorigenic senescence-associated secretory phenotype by promoting IL1A translation.",
+      "year": 2015
+    },
+    {
+      "abstract_excerpt": "Senescent cells (SCs) accumulate with age and after genotoxic stress, such as total-body irradiation (TBI). Clearance of SCs in a progeroid mouse model using a transgenic approach delays several age-associated disorders, suggesting that SCs play a causative role in certain age-related pathologies. Thus, a 'senolytic' pharmacological...",
+      "author_count": 18,
+      "authors": [
+        "Chang J",
+        "Wang Y",
+        "Shao L",
+        "Laberge RM",
+        "Demaria M"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26657143/",
+      "doi": "10.1038/nm.4010",
+      "http_status": 200,
+      "journal": "Nat Med",
+      "pmcid": "PMC4762215",
+      "pmid": "26657143",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26657143&retmode=xml",
+      "raw_xml_bytes": 31236,
+      "receipt_sha256": "916760bd5d527b7f5a1944d7f55ee492670675632d76d3ce6bd89ed409f3bc4d",
+      "title": "Clearance of senescent cells by ABT263 rejuvenates aged hematopoietic stem cells in mice.",
+      "year": 2016
+    },
+    {
+      "abstract_excerpt": "Aging is associated with visceral adiposity, metabolic disorders, and chronic low-grade inflammation. 17α-estradiol (17α-E2), a naturally occurring enantiomer of 17β-estradiol (17β-E2), extends life span in male mice through unresolved mechanisms. We tested whether 17α-E2 could alleviate age-related metabolic dysfunction and...",
+      "author_count": 24,
+      "authors": [
+        "Stout MB",
+        "Steyn FJ",
+        "Jurczak MJ",
+        "Camporez JG",
+        "Zhu Y"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26809497/",
+      "doi": "10.1093/gerona/glv309",
+      "http_status": 200,
+      "journal": "J Gerontol A Biol Sci Med Sci",
+      "pmcid": "PMC5155656",
+      "pmid": "26809497",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26809497&retmode=xml",
+      "raw_xml_bytes": 46105,
+      "receipt_sha256": "30f5919e93065ee2ad4513a29b581df7a67846788108887b38438c3b22f38d1e",
+      "title": "17α-Estradiol Alleviates Age-related Metabolic and Inflammatory Dysfunction in Male Mice Without Inducing Feminization.",
+      "year": 2017
+    },
+    {
+      "abstract_excerpt": "NAD+ availability decreases with age and in certain disease conditions. Nicotinamide mononucleotide (NMN), a key NAD+ intermediate, has been shown to enhance NAD+ biosynthesis and ameliorate various pathologies in mouse disease models. In this study, we conducted a 12-month-long NMN administration to regular chow-fed wild-type C57BL/6N...",
+      "author_count": 12,
+      "authors": [
+        "Mills KF",
+        "Yoshida S",
+        "Stein LR",
+        "Grozio A",
+        "Kubota S"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/28068222/",
+      "doi": "10.1016/j.cmet.2016.09.013",
+      "http_status": 200,
+      "journal": "Cell Metab",
+      "pmcid": "PMC5668137",
+      "pmid": "28068222",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28068222&retmode=xml",
+      "raw_xml_bytes": 30233,
+      "receipt_sha256": "d086a313514420cc23e9e5e6536b03fc0b997a31c4807fc476c14ac52b2923d2",
+      "title": "Long-Term Administration of Nicotinamide Mononucleotide Mitigates Age-Associated Physiological Decline in Mice.",
+      "year": 2016
+    },
+    {
+      "abstract_excerpt": "Gut bacteria occupy the interface between the organism and the external environment, contributing to homeostasis and disease. Yet, the causal role of the gut microbiota during host aging is largely unexplored. Here, using the African turquoise killifish (Nothobranchius furzeri), a naturally short-lived vertebrate, we show that the gut...",
+      "author_count": 7,
+      "authors": [
+        "Smith P",
+        "Willemsen D",
+        "Popkes M",
+        "Metge F",
+        "Gandiwa E"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/28826469/",
+      "doi": "10.7554/eLife.27014",
+      "http_status": 200,
+      "journal": "Elife",
+      "pmcid": "PMC5566455",
+      "pmid": "28826469",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28826469&retmode=xml",
+      "raw_xml_bytes": 43407,
+      "receipt_sha256": "398ef479ad77639ec09f8eeb79676c41c171089fe1258d80c82212b6effa34c3",
+      "title": "Regulation of life span by the gut microbiota in the short-lived African turquoise killifish.",
+      "year": 2017
+    },
+    {
+      "abstract_excerpt": "The strengths and limitations of the major methods developed to measure telomere lengths (TLs) in cells and tissues are presented in this review. These include Q-PCR (Quantitative Polymerase Chain Reaction), TRF (Terminal Restriction Fragment) analysis, a variety of Q-FISH (Quantitative Fluorescence In Situ Hybridization) methods, STELA...",
+      "author_count": 3,
+      "authors": [
+        "Lai TP",
+        "Wright WE",
+        "Shay JW"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29335378/",
+      "doi": "10.1098/rstb.2016.0451",
+      "http_status": 200,
+      "journal": "Philos Trans R Soc Lond B Biol Sci",
+      "pmcid": "PMC5784071",
+      "pmid": "29335378",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=29335378&retmode=xml",
+      "raw_xml_bytes": 33647,
+      "receipt_sha256": "fd604eb430858763c4276eba7a2a174df098ef207e9dba07b4bae83f98df833a",
+      "title": "Comparison of telomere length measurement methods.",
+      "year": 2018
+    },
+    {
+      "abstract_excerpt": "Physical function declines in old age, portending disability, increased health expenditures, and mortality. Cellular senescence, leading to tissue dysfunction, may contribute to these consequences of aging, but whether senescence can directly drive age-related pathology and be therapeutically targeted is still unclear. Here we...",
+      "author_count": 33,
+      "authors": [
+        "Xu M",
+        "Pirtskhalava T",
+        "Farr JN",
+        "Weigand BM",
+        "Palmer AK"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29988130/",
+      "doi": "10.1038/s41591-018-0092-9",
+      "http_status": 200,
+      "journal": "Nat Med",
+      "pmcid": "PMC6082705",
+      "pmid": "29988130",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=29988130&retmode=xml",
+      "raw_xml_bytes": 38781,
+      "receipt_sha256": "d1618a4e854d919b8c120f2d8a8f79a584fbe2fb07c6044be9e7db8029c893f3",
+      "title": "Senolytics improve physical function and increase lifespan in old age.",
+      "year": 2018
+    },
+    {
+      "abstract_excerpt": "The gut microbiome is emerging as a key regulator of several metabolic, immune and neuroendocrine pathways1,2. Gut microbiome deregulation has been implicated in major conditions such as obesity, type 2 diabetes, cardiovascular disease, non-alcoholic fatty acid liver disease and cancer3-6, but its precise role in aging remains to be...",
+      "author_count": 17,
+      "authors": [
+        "Bárcena C",
+        "Valdés-Mas R",
+        "Mayoral P",
+        "Garabaya C",
+        "Durand S"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31332389/",
+      "doi": "10.1038/s41591-019-0504-5",
+      "http_status": 200,
+      "journal": "Nat Med",
+      "pmcid": "",
+      "pmid": "31332389",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31332389&retmode=xml",
+      "raw_xml_bytes": 22291,
+      "receipt_sha256": "4565b3568f9630f7bcab9d42e356d73f9de52c387c6be97368078e6bdd4bfb06",
+      "title": "Healthspan and lifespan extension by fecal microbiota transplantation into progeroid mice.",
+      "year": 2019
+    },
+    {
+      "abstract_excerpt": "Failure to make adaptive immune responses is a hallmark of aging. Reduced B cell function leads to poor vaccination efficacy and a high prevalence of infections in the elderly. Here we show that reduced autophagy is a central molecular mechanism underlying immune senescence. Autophagy levels are specifically reduced in mature...",
+      "author_count": 15,
+      "authors": [
+        "Zhang H",
+        "Alsaleh G",
+        "Feltham J",
+        "Sun Y",
+        "Napolitano G"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31474573/",
+      "doi": "10.1016/j.molcel.2019.08.005",
+      "http_status": 200,
+      "journal": "Mol Cell",
+      "pmcid": "PMC6863385",
+      "pmid": "31474573",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31474573&retmode=xml",
+      "raw_xml_bytes": 37077,
+      "receipt_sha256": "8d66db729de060a12f9fde05506d80faf9bb34e20cc92e8b8cb93b2fbecb95fb",
+      "title": "Polyamines Control eIF5A Hypusination, TFEB Translation, and Autophagy to Reverse B Cell Senescence.",
+      "year": 2019
+    },
+    {
+      "abstract_excerpt": "Epigenetic \"clocks\" can now surpass chronological age in accuracy for estimating biological age. Here, we use four such age estimators to show that epigenetic aging can be reversed in humans. Using a protocol intended to regenerate the thymus, we observed protective immunological changes, improved risk indices for many age-related...",
+      "author_count": 10,
+      "authors": [
+        "Fahy GM",
+        "Brooke RT",
+        "Watson JP",
+        "Good Z",
+        "Vasanawala SS"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31496122/",
+      "doi": "10.1111/acel.13028",
+      "http_status": 200,
+      "journal": "Aging Cell",
+      "pmcid": "PMC6826138",
+      "pmid": "31496122",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31496122&retmode=xml",
+      "raw_xml_bytes": 38218,
+      "receipt_sha256": "16efb4abf0ef0b3a635f522ac6ce2c6bf4e10547acbca8d5139f41e31d6e1a01",
+      "title": "Reversal of epigenetic aging and immunosenescent trends in humans.",
+      "year": 2019
+    },
+    {
+      "abstract_excerpt": "Epigenetic clocks comprise a set of CpG sites whose DNA methylation levels measure subject age. These clocks are acknowledged as a highly accurate molecular correlate of chronological age in humans and other vertebrates. Also, extensive research is aimed at their potential to quantify biological aging rates and test longevity or...",
+      "author_count": 21,
+      "authors": [
+        "Bell CG",
+        "Lowe R",
+        "Adams PD",
+        "Baccarelli AA",
+        "Beck S"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31767039/",
+      "doi": "10.1186/s13059-019-1824-y",
+      "http_status": 200,
+      "journal": "Genome Biol",
+      "pmcid": "PMC6876109",
+      "pmid": "31767039",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31767039&retmode=xml",
+      "raw_xml_bytes": 118451,
+      "receipt_sha256": "5814069a0dad6dc1b845fe40ee8fb06bf1a28894a5e3f3f3e10b9a45d1f90cc2",
+      "title": "DNA methylation aging clocks: challenges and recommendations.",
+      "year": 2019
+    },
+    {
+      "abstract_excerpt": "Age is a non-modifiable risk factor for the inflammation that underlies age-associated diseases; thus, anti-inflammaging drugs hold promise for increasing health span. Cytokine profiling and bioinformatic analyses showed that Th17 cytokine production differentiates CD4+ T cells from lean, normoglycemic older and younger subjects, and...",
+      "author_count": 21,
+      "authors": [
+        "Bharath LP",
+        "Agrawal M",
+        "McCambridge G",
+        "Nicholas DA",
+        "Hasturk H"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32402267/",
+      "doi": "10.1016/j.cmet.2020.04.015",
+      "http_status": 200,
+      "journal": "Cell Metab",
+      "pmcid": "PMC7217133",
+      "pmid": "32402267",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32402267&retmode=xml",
+      "raw_xml_bytes": 45432,
+      "receipt_sha256": "98fa4aa65065f91913dce39ed6e23bc204be08d068490ea40ebdc01d060606aa",
+      "title": "Metformin Enhances Autophagy and Normalizes Mitochondrial Function to Alleviate Aging-Associated Inflammation.",
+      "year": 2020
+    },
+    {
+      "abstract_excerpt": "Urolithin A (UA) is a natural dietary, microflora-derived metabolite shown to stimulate mitophagy and improve muscle health in old animals and in preclinical models of aging1. Here, we report the results of a first-in-human clinical trial in which we administered UA, either as a single dose or as multiple doses over a 4-week period, to...",
+      "author_count": 9,
+      "authors": [
+        "Andreux PA",
+        "Blanco-Bose W",
+        "Ryu D",
+        "Burdet F",
+        "Ibberson M"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32694802/",
+      "doi": "10.1038/s42255-019-0073-4",
+      "http_status": 200,
+      "journal": "Nat Metab",
+      "pmcid": "",
+      "pmid": "32694802",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32694802&retmode=xml",
+      "raw_xml_bytes": 7798,
+      "receipt_sha256": "3744eaec59d0a7947fd3dd9a80e050e37694f537f8961587573e9688a7f03c4f",
+      "title": "The mitophagy activator urolithin A is safe and induces a molecular signature of improved mitochondrial and cellular health in humans.",
+      "year": 2019
+    },
+    {
+      "abstract_excerpt": "Vaccines are powerful tools to develop immune memory to infectious diseases and prevent excess mortality. In older adults, however vaccines are generally less efficacious and the molecular mechanisms that underpin this remain largely unknown. Autophagy, a process known to prevent aging, is critical for the maintenance of immune memory in...",
+      "author_count": 11,
+      "authors": [
+        "Alsaleh G",
+        "Panse I",
+        "Swadling L",
+        "Zhang H",
+        "Richter FC"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33317695/",
+      "doi": "10.7554/eLife.57950",
+      "http_status": 200,
+      "journal": "Elife",
+      "pmcid": "PMC7744099",
+      "pmid": "33317695",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33317695&retmode=xml",
+      "raw_xml_bytes": 43121,
+      "receipt_sha256": "58dc868f055e711a9b61d8612eade0200f54e739314146314a740bd60dba051f",
+      "title": "Autophagy in T cells from aged donors is maintained by spermidine and correlates with function and vaccine responses.",
+      "year": 2020
+    },
+    {
+      "abstract_excerpt": "The gut microbiome has important effects on human health, yet its importance in human ageing remains unclear. In the present study, we demonstrate that, starting in mid-to-late adulthood, gut microbiomes become increasingly unique to individuals with age. We leverage three independent cohorts comprising over 9,000 individuals and find...",
+      "author_count": 21,
+      "authors": [
+        "Wilmanski T",
+        "Diener C",
+        "Rappaport N",
+        "Patwardhan S",
+        "Wiedrick J"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33619379/",
+      "doi": "10.1038/s42255-021-00348-0",
+      "http_status": 200,
+      "journal": "Nat Metab",
+      "pmcid": "PMC8169080",
+      "pmid": "33619379",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33619379&retmode=xml",
+      "raw_xml_bytes": 36534,
+      "receipt_sha256": "876b87c371536f43eaed7ef3c4ead0ff9d9dd8dae3d22298d4bdec71e918a92e",
+      "title": "Gut microbiome pattern reflects healthy ageing and predicts survival in humans.",
+      "year": 2021
+    },
+    {
+      "abstract_excerpt": "In 2008, we published the first set of guidelines for standardizing research in autophagy. Since then, this topic has received increasing attention, and many scientists have entered the field. Our knowledge base and relevant new technologies have also been expanding. Thus, it is important to formulate on a regular basis updated...",
+      "author_count": 2929,
+      "authors": [
+        "Klionsky DJ",
+        "Abdel-Aziz AK",
+        "Abdelfatah S",
+        "Abdellatif M",
+        "Abdoli A"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33634751/",
+      "doi": "10.1080/15548627.2020.1797280",
+      "http_status": 200,
+      "journal": "Autophagy",
+      "pmcid": "PMC7996087",
+      "pmid": "33634751",
+      "publication_types": [
+        "Guideline",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33634751&retmode=xml",
+      "raw_xml_bytes": 2722577,
+      "receipt_sha256": "e4fedaaa581385b15b8c27c8c4d162da400041c7e40f487e591c67a0c9bf1754",
+      "title": "Guidelines for the use and interpretation of assays for monitoring autophagy (4th edition)1.",
+      "year": 2021
+    },
+    {
+      "abstract_excerpt": "Epigenetic clocks are mathematically derived age estimators that are based on combinations of methylation values that change with age at specific CpGs in the genome. These clocks are widely used to measure the age of tissues and cells1,2. The discrepancy between epigenetic age (EpiAge), as estimated by these clocks, and chronological age...",
+      "author_count": 12,
+      "authors": [
+        "Kabacik S",
+        "Lowe D",
+        "Fransen L",
+        "Leonard M",
+        "Ang SL"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37034474/",
+      "doi": "10.1038/s43587-022-00220-0",
+      "http_status": 200,
+      "journal": "Nat Aging",
+      "pmcid": "PMC10077971",
+      "pmid": "37034474",
+      "publication_types": [
+        "Research Support, Non-U.S. Gov't",
+        "Letter"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=37034474&retmode=xml",
+      "raw_xml_bytes": 22447,
+      "receipt_sha256": "993187e47a66bff99cffcdcbfaf589e82f0743d45fb56301dc440efa66cfbc96",
+      "title": "The relationship between epigenetic age and the hallmarks of aging in human cells.",
+      "year": 2022
+    },
+    {
+      "abstract_excerpt": "Machine learning models based on DNA methylation data can predict biological age but often lack causal insights. By harnessing large-scale genetic data through epigenome-wide Mendelian randomization, we identified CpG sites potentially causal for aging-related traits. Neither the existing epigenetic clocks nor age-related differential...",
+      "author_count": 10,
+      "authors": [
+        "Ying K",
+        "Liu H",
+        "Tarkhov AE",
+        "Sadler MC",
+        "Lu AT"
+      ],
+      "canonical_pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38243142/",
+      "doi": "10.1038/s43587-023-00557-0",
+      "http_status": 200,
+      "journal": "Nat Aging",
+      "pmcid": "PMC11070280",
+      "pmid": "38243142",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "query_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38243142&retmode=xml",
+      "raw_xml_bytes": 30512,
+      "receipt_sha256": "e2cce064f43528ae86b11e2b274db74ea6855fc92506bab8932cee40d596a654",
+      "title": "Causality-enriched epigenetic age uncouples damage and adaptation.",
+      "year": 2024
+    }
+  ],
+  "retrieved_date": "2026-12-02",
+  "schema": "hallmark-evidence-fetch-receipts/1",
+  "source_service": "NCBI PubMed E-utilities (eutils.ncbi.nlm.nih.gov)",
+  "study_id": "hallmark-evidence-dossiers-2026-12-02"
+}

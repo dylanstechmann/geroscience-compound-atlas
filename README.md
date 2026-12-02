@@ -219,3 +219,22 @@ title-screened citations to `E0_hypothesis_or_slogan`). All task hours and
 cross-repo links are synthetic and illustrative; see
 [`docs/settlement-004.md`](docs/settlement-004.md) for pinned SHA-256 digests,
 reconciliation tables, and non-formulary boundaries.
+
+## Settlement-005 operations & longevity contribution
+
+This repository also publishes a deterministic, pure-stdlib `settlement-005`
+`operations-contribution/3` artifact in
+[`examples/settlement-005/operations-contribution.json`](examples/settlement-005/operations-contribution.json)
+(emitted by `python3 -B src/atlas/settlement_005.py emit-settlement-005` and
+verified by `PYTHONPATH=src python3 -B -m atlas.settlement_005 check`, or via
+`geroatlas emit-settlement-005` / `geroatlas check-settlement-005`). It keeps
+`data/curated/curated_evidence.csv` and `src/atlas/data/citation_audit.json`
+unmodified (all 57 displayed grades withheld at `E0`), pairs them with live
+NCBI PubMed primary-source dossiers and negative-control limits in
+[`docs/hallmark-evidence-dossiers-2026-12-02/`](docs/hallmark-evidence-dossiers-2026-12-02/README.md)
+(resolving all 4 `needs_reading` rows, closing the `telomere_attrition` and
+`loss_of_proteostasis` gaps, strictly capping `epigenetic_alterations` at
+`E1_in_vitro_or_correlative`, and emitting `0` `E4_human_or_lifespan` claims
+with `owner_review_status: "pending"` on every link), and removes retired
+`settlement-004` dependencies. See [`docs/settlement-005.md`](docs/settlement-005.md)
+for pinned SHA-256 digests, hallmark tables, and non-formulary guardrails.

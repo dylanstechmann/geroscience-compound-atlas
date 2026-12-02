@@ -1,0 +1,1116 @@
+{
+  "created_date": "2026-12-02",
+  "disclaimer": "AI-assisted personal hobby and learning primary-source evidence dossier study for geroscience-compound-atlas (settlement-005). All entries are backed by live NCBI PubMed E-utilities XML receipts in FETCH_RECEIPTS.json and carry owner_review_status='pending' and e4_claim_allowed=false. data/curated/curated_evidence.csv and src/atlas/data/citation_audit.json remain unmodified, and all 57 active displayed atlas grades stay withheld at E0 pending human full-text review. Not a formulary, dosing/cycle/vendor/stacking guide, or medical recommender; epigenetic clocks are strictly capped at E1_in_vitro_or_correlative and never treated as functional rejuvenation.",
+  "dossier_count": 45,
+  "dossiers": [
+    {
+      "curated_row_lines": [
+        10
+      ],
+      "doi": "10.1038/nbt1358",
+      "dossier_id": "altered_intercellular_communication:pmid-18183025",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E2_target_engagement",
+      "hallmark": "altered_intercellular_communication",
+      "journal": "Nat Biotechnol",
+      "negative_controls_and_limits": [
+        "Replaces HTTP-404 ChEMBL document ID on row 10 (CHEMBL768913); cell-free biochemical kinome binding only (E2_target_engagement).",
+        "Explicitly highlights broad multi-kinase off-target binding of dasatinib across the human kinome, contradicting narrow single-target EPHA2 attribution and proving zero aging efficacy."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "18183025",
+      "receipt_sha256": "501b85a9305209b83275f899423f38ea1eea9de0adabf8eec15547280e381547",
+      "summary_from_abstract": "Karaman et al. (2008 Nat Biotechnol) profiled quantitative binding interaction maps of 38 kinase inhibitors (including dasatinib) across 317 human kinases (>50% of the human kinome), introducing selectivity scores and showing small assay panels misestimate multi-kinase promiscuity.",
+      "title": "A quantitative analysis of kinase inhibitor selectivity.",
+      "year": 2008
+    },
+    {
+      "curated_row_lines": [
+        4,
+        25
+      ],
+      "doi": "10.1038/ncb3195",
+      "dossier_id": "altered_intercellular_communication:pmid-26147250",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "altered_intercellular_communication",
+      "journal": "Nat Cell Biol",
+      "negative_controls_and_limits": [
+        "Murine xenograft paracrine co-injection and in vitro fibroblast conditioning; does not establish safe systemic human paracrine modulation or lifespan extension."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "26147250",
+      "receipt_sha256": "ef8055aaa469cb9ea5f374dce37e9fb9b2f507e4e0f63bc742ee40f3b64a40e5",
+      "summary_from_abstract": "Laberge et al. (2015 Nat Cell Biol) demonstrated that rapamycin suppresses paracrine SASP intercellular signaling from senescent fibroblasts (via IL1A translation/NF-kB), blunting paracrine stimulation of prostate tumor growth in mice.",
+      "title": "MTOR regulates the pro-tumorigenic senescence-associated secretory phenotype by promoting IL1A translation.",
+      "year": 2015
+    },
+    {
+      "curated_row_lines": [
+        25
+      ],
+      "doi": "10.1016/j.molcel.2019.08.005",
+      "dossier_id": "altered_intercellular_communication:pmid-31474573",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "altered_intercellular_communication",
+      "journal": "Mol Cell",
+      "negative_controls_and_limits": [
+        "Replaces broken row 25 (PMID:30472097, VANGL2/integrin paper); curated_evidence.csv rows 10, 25, and 56 remain unmodified and withheld at E0 pending owner review.",
+        "Row 56 (BPC-157 gray-market anti-aging copy) remains strictly E0 with zero verified longevity evidence.",
+        "Adaptive vaccine/B-cell immune endpoint in mice and ex vivo human cells does not establish human longevity or systemic tissue restoration."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "31474573",
+      "receipt_sha256": "8d66db729de060a12f9fde05506d80faf9bb34e20cc92e8b8cb93b2fbecb95fb",
+      "summary_from_abstract": "Zhang et al. (2019 Mol Cell) demonstrated that spermidine restores age-impaired adaptive memory B-cell immune responses in vivo in old mice and improves old human B-cell responses ex vivo via eIF5A hypusination, TFEB translation, and autophagy.",
+      "title": "Polyamines Control eIF5A Hypusination, TFEB Translation, and Autophagy to Reverse B Cell Senescence.",
+      "year": 2019
+    },
+    {
+      "curated_row_lines": [
+        31
+      ],
+      "doi": "10.1158/0008-5472.CAN-07-5836",
+      "dossier_id": "cellular_senescence:pmid-18451170",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E2_target_engagement",
+      "hallmark": "cellular_senescence",
+      "journal": "Cancer Res",
+      "negative_controls_and_limits": [
+        "Replaces broken row 31 (PMID:18698246, photodynamic therapy for skin lesions); biochemical target engagement and oncology xenograft characterization only (E2_target_engagement).",
+        "Oncology apoptosis study with no aging or longevity endpoint; BCL-xL engagement directly underlies platelet toxicity."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "18451170",
+      "receipt_sha256": "770e33cc14479f8a6a9543ac11a147ed86fd7005ebe64e43db302fa5ccf1f7c8",
+      "summary_from_abstract": "Tse et al. (2008 Cancer Res) characterized ABT-263 (navitoclax) as an orally bioavailable BH3 mimetic with sub-nanomolar binding affinity (Ki < 1 nmol/L) for Bcl-2, Bcl-xL, and Bcl-w, disrupting pro-survival complexes and inducing apoptosis in tumor xenograft models.",
+      "title": "ABT-263: a potent and orally bioavailable Bcl-2 family inhibitor.",
+      "year": 2008
+    },
+    {
+      "curated_row_lines": [
+        9
+      ],
+      "doi": "10.1111/acel.12344",
+      "dossier_id": "cellular_senescence:pmid-25754370",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "cellular_senescence",
+      "journal": "Aging Cell",
+      "negative_controls_and_limits": [
+        "Replaces broken row 9 (PMID:25754376, oxazolidinedione synthesis chemistry); curated_evidence.csv stays untouched at E0 pending owner review.",
+        "Highlights narrow cell-type selectivity of single agents (dasatinib fails alone in senescent endothelial cells) and reliance on short-term/progeroid mouse endpoints rather than human RCTs."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "25754370",
+      "receipt_sha256": "387a2da188578fe52a2827675e2bc9958c76f05371099f828451dbeeb9067ff4",
+      "summary_from_abstract": "Zhu et al. (2015 Aging Cell) identified senescent-cell pro-survival networks and showed cell-type-selective killing in vitro (dasatinib eliminated senescent human fat-cell progenitors; quercetin targeted senescent endothelial cells) alongside reduced senescent burden and improved cardiovascular/healthspan markers in aged, irradiated, and Ercc1 mice.",
+      "title": "The Achilles' heel of senescent cells: from transcriptome to senolytic drugs.",
+      "year": 2015
+    },
+    {
+      "curated_row_lines": [
+        4
+      ],
+      "doi": "10.1038/ncb3195",
+      "dossier_id": "cellular_senescence:pmid-26147250",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "cellular_senescence",
+      "journal": "Nat Cell Biol",
+      "negative_controls_and_limits": [
+        "Replaces broken row 4 (PMID:26140592, Argonaute nucleic-acid imaging); note that this paper operates via IL1A translation/NF-kB rather than exclusively MAPKAPK2.",
+        "Senomorphic SASP suppression in cultured cells and mouse tumor-xenograft co-injection, not senescent-cell ablation or human clinical proof."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "26147250",
+      "receipt_sha256": "ef8055aaa469cb9ea5f374dce37e9fb9b2f507e4e0f63bc742ee40f3b64a40e5",
+      "summary_from_abstract": "Laberge et al. (2015 Nat Cell Biol) showed that rapamycin suppresses the pro-inflammatory SASP of senescent cells by selectively blocking translation of membrane-bound IL1A, diminishing NF-kB activity and IL6 secretion, and blunting senescent fibroblast stimulation of prostate tumor growth in mice.",
+      "title": "MTOR regulates the pro-tumorigenic senescence-associated secretory phenotype by promoting IL1A translation.",
+      "year": 2015
+    },
+    {
+      "curated_row_lines": [
+        30
+      ],
+      "doi": "10.1038/nm.4010",
+      "dossier_id": "cellular_senescence:pmid-26657143",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "cellular_senescence",
+      "journal": "Nat Med",
+      "negative_controls_and_limits": [
+        "Replaces broken shared PMID:26711582 (archaeal lake waters) on row 30; curated_evidence.csv remains unmodified at E0 pending owner review.",
+        "Severe translational safety limit: BCL-xL inhibition causes severe thrombocytopenia and hematologic toxicity in clinical oncology, precluding benign anti-aging extrapolation."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "26657143",
+      "receipt_sha256": "916760bd5d527b7f5a1944d7f55ee492670675632d76d3ce6bd89ed409f3bc4d",
+      "summary_from_abstract": "Chang et al. (2016 Nat Med) reported that oral ABT263 (navitoclax, a BCL-2/BCL-xL inhibitor) selectively killed senescent cells in culture across cell types and depleted senescent bone-marrow HSCs and muscle stem cells in sublethally irradiated and normally aged mice.",
+      "title": "Clearance of senescent cells by ABT263 rejuvenates aged hematopoietic stem cells in mice.",
+      "year": 2016
+    },
+    {
+      "curated_row_lines": [
+        7,
+        11
+      ],
+      "doi": "10.1038/s41591-018-0092-9",
+      "dossier_id": "cellular_senescence:pmid-29988130",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "cellular_senescence",
+      "journal": "Nat Med",
+      "negative_controls_and_limits": [
+        "Replaces broken shared PMID:28826136 (soil PCBs in Shanghai) on rows 7 and 11; curated_evidence.csv stays unmodified and withheld at E0 pending owner review.",
+        "Mouse lifespan/function and ex vivo human adipose explants only; dasatinib is a potent oncology multi-kinase inhibitor with hematologic and pleural toxicity risks — no dosing or clinical recommendation."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "29988130",
+      "receipt_sha256": "d1618a4e854d919b8c120f2d8a8f79a584fbe2fb07c6044be9e7db8029c893f3",
+      "summary_from_abstract": "Xu et al. (2018 Nat Med) showed that transplanting senescent cells into young or older mice caused persistent physical dysfunction and reduced survival, whereas intermittent oral dasatinib plus quercetin (D+Q) reduced senescent cells and proinflammatory cytokines in human adipose explants and increased remaining post-treatment survival by 36% in old mice.",
+      "title": "Senolytics improve physical function and increase lifespan in old age.",
+      "year": 2018
+    },
+    {
+      "curated_row_lines": [
+        49
+      ],
+      "doi": "",
+      "dossier_id": "chronic_inflammation:pmid-10477620",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E1_in_vitro_or_correlative",
+      "hallmark": "chronic_inflammation",
+      "journal": "J Immunol",
+      "negative_controls_and_limits": [
+        "Replaces needs_reading row 49 (PMID:19149749, general inflammation review with zero curcumin mention); in vitro cell-line assay only (E1_in_vitro_or_correlative).",
+        "Curcumin is a classic pan-assay interference compound (PAINS) with chemical instability and very poor systemic oral bioavailability; in vitro NF-kB inhibition does not translate cleanly in vivo."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "10477620",
+      "receipt_sha256": "e30e3b41071bd921edb66ab56f20005da16be76a9fb178b5f9241d28d454d350",
+      "summary_from_abstract": "Jobin et al. (1999 J Immunol) reported that curcumin blocked cytokine-induced IKK activity, IkappaBalpha degradation, RelA nuclear translocation, and IL-8/ICAM-1 expression in cultured intestinal epithelial cell lines (IEC-6, HT-29, Caco-2), acting upstream of NIK/IKK.",
+      "title": "Curcumin blocks cytokine-mediated NF-kappa B activation and proinflammatory gene expression by inhibiting inhibitory factor I-kappa B kinase activity.",
+      "year": 1999
+    },
+    {
+      "curated_row_lines": [
+        21
+      ],
+      "doi": "10.1111/acel.12075",
+      "dossier_id": "chronic_inflammation:pmid-23521863",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E2_target_engagement",
+      "hallmark": "chronic_inflammation",
+      "journal": "Aging Cell",
+      "negative_controls_and_limits": [
+        "Replaces broken row 21 (PMID:23708518, USP15 deubiquitylase); cell-culture mechanistic target-engagement study (E2_target_engagement), not an aged-mouse systemic cytokine trial.",
+        "Notably contradicts simple AMPK-only attribution in row 21 because NF-kB suppression persisted in ampk-null fibroblasts."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "23521863",
+      "receipt_sha256": "c53f450a9c7d59fdbca20678dfb32686affc81db60193b79a0eead1cb006d16c",
+      "summary_from_abstract": "Moiseeva et al. (2013 Aging Cell) showed that metformin inhibited SASP inflammatory cytokine gene expression by blocking IKKalpha/beta phosphorylation and NF-kB nuclear translocation in senescent cells, independently of AMPK (confirmed in ampk-null fibroblasts and LPS-stimulated macrophages).",
+      "title": "Metformin inhibits the senescence-associated secretory phenotype by interfering with IKK/NF-κB activation.",
+      "year": 2013
+    },
+    {
+      "curated_row_lines": [
+        28
+      ],
+      "doi": "10.1093/gerona/glv309",
+      "dossier_id": "chronic_inflammation:pmid-26809497",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "chronic_inflammation",
+      "journal": "J Gerontol A Biol Sci Med Sci",
+      "negative_controls_and_limits": [
+        "Replaces broken row 28 (PMID:30139981, ferromagnetism in a topological semimetal); sex-specific male-mouse study only — no female benefit established.",
+        "Notice negative tissue-specificity contrast in the abstract: AMPK/mTORC1 shifts occurred in visceral adipose tissue but NOT in liver or quadriceps muscle."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "26809497",
+      "receipt_sha256": "30f5919e93065ee2ad4513a29b581df7a67846788108887b38438c3b22f38d1e",
+      "summary_from_abstract": "Stout et al. (2017 J Gerontol A) reported that 17alpha-estradiol reduced visceral adiposity, metabolic dysfunction, and both visceral-adipose and circulating inflammatory mediators in male mice without feminization or cardiac dysfunction, with tissue-specific AMPK/mTORC1 shifts in visceral fat.",
+      "title": "17α-Estradiol Alleviates Age-related Metabolic and Inflammatory Dysfunction in Male Mice Without Inducing Feminization.",
+      "year": 2017
+    },
+    {
+      "curated_row_lines": [
+        8
+      ],
+      "doi": "10.1038/s41591-018-0092-9",
+      "dossier_id": "chronic_inflammation:pmid-29988130",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "chronic_inflammation",
+      "journal": "Nat Med",
+      "negative_controls_and_limits": [
+        "Replaces broken row 8 (PMID:30953051, masked hypertension); critically, row 8 listed Dasatinib alone whereas Xu 2018 tested the Dasatinib + Quercetin combination.",
+        "Ex vivo human explants and aged mouse models only; curated_evidence.csv row 8 stays untouched and withheld at E0 pending owner review."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "29988130",
+      "receipt_sha256": "d1618a4e854d919b8c120f2d8a8f79a584fbe2fb07c6044be9e7db8029c893f3",
+      "summary_from_abstract": "Xu et al. (2018 Nat Med) demonstrated that dasatinib plus quercetin reduced secretion of frailty-related proinflammatory SASP cytokines in naturally aged human adipose tissue explants and mitigated physical dysfunction in aged mice.",
+      "title": "Senolytics improve physical function and increase lifespan in old age.",
+      "year": 2018
+    },
+    {
+      "curated_row_lines": [
+        21
+      ],
+      "doi": "10.1016/j.cmet.2020.04.015",
+      "dossier_id": "chronic_inflammation:pmid-32402267",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E2_target_engagement",
+      "hallmark": "chronic_inflammation",
+      "journal": "Cell Metab",
+      "negative_controls_and_limits": [
+        "Ex vivo human T-cell immune profiling (E2_target_engagement); does not substitute for randomized clinical morbidity or longevity endpoints (TAME remains incomplete)."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "32402267",
+      "receipt_sha256": "98fa4aa65065f91913dce39ed6e23bc204be08d068490ea40ebdc01d060606aa",
+      "summary_from_abstract": "Bharath et al. (2020 Cell Metab) showed metformin alleviated an aging-associated Th17 cytokine inflammaging profile in CD4+ T cells from older lean normoglycemic adults via autophagy and mitochondrial bioenergetics restoration.",
+      "title": "Metformin Enhances Autophagy and Normalizes Mitochondrial Function to Alleviate Aging-Associated Inflammation.",
+      "year": 2020
+    },
+    {
+      "curated_row_lines": [
+        46
+      ],
+      "doi": "10.2337/db06-0006",
+      "dossier_id": "deregulated_nutrient_sensing:pmid-16873688",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "deregulated_nutrient_sensing",
+      "journal": "Diabetes",
+      "negative_controls_and_limits": [
+        "Replaces needs_reading row 46 (PMID:15545992, Randle-cycle commentary with zero berberine mention); metabolic-disease rodent models (db/db, HFD rat), NOT normal-aging lifespan.",
+        "Poor oral bioavailability and gastrointestinal side effects limit translational extrapolation; curated_evidence.csv row 46 remains untouched at E0 pending owner review."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "16873688",
+      "receipt_sha256": "b8f8e32b14425981b12460da94f39f01d364334cb9a305fbeddc0745d976925f",
+      "summary_from_abstract": "Lee et al. (2006 Diabetes) showed that berberine activated AMPK in 3T3-L1 adipocytes and L6 myotubes, improved glucose tolerance and reduced body weight without altering food intake in diabetic db/db mice, and improved insulin action and triglycerides in high-fat-fed Wistar rats.",
+      "title": "Berberine, a natural plant product, activates AMP-activated protein kinase with beneficial metabolic effects in diabetic and insulin-resistant states.",
+      "year": 2006
+    },
+    {
+      "curated_row_lines": [
+        26
+      ],
+      "doi": "10.1038/cdd.2014.215",
+      "dossier_id": "deregulated_nutrient_sensing:pmid-25526088",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E2_target_engagement",
+      "hallmark": "deregulated_nutrient_sensing",
+      "journal": "Cell Death Differ",
+      "negative_controls_and_limits": [
+        "Replaces broken row 26 (PMID:25439502, low-glycemic food questionnaire); biochemical recombinant-enzyme and cultured-cell target engagement (E2_target_engagement).",
+        "Shared inhibitory behavior with PAINS polyphenols (curcumin, anacardic acid) warrants caution regarding specificity and physiological concentration thresholds."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "25526088",
+      "receipt_sha256": "62e4c16430e85ec72ffa6cbb404b0bedadfd9a222bac87f1b1550dfdf6411600",
+      "summary_from_abstract": "Pietrocola et al. (2015 Cell Death Differ) demonstrated that spermidine (alongside anacardic acid, curcumin, and garcinol) directly inhibited recombinant EP300 lysine acetyltransferase activity in vitro, lowered cellular acetylation, inhibited mTORC1, and induced cytoplasmic autophagy markers in cultured human cells.",
+      "title": "Spermidine induces autophagy by inhibiting the acetyltransferase EP300.",
+      "year": 2015
+    },
+    {
+      "curated_row_lines": [
+        52
+      ],
+      "doi": "10.1016/j.cell.2015.06.023",
+      "dossier_id": "deregulated_nutrient_sensing:pmid-26119340",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "deregulated_nutrient_sensing",
+      "journal": "Cell",
+      "negative_controls_and_limits": [
+        "Replaces broken row 52 (PMID:26113653, Aspergillus PCR review); invertebrate Drosophila model only — does NOT substantiate row 52's mouse metabolic-health clause.",
+        "Trametinib is an oncology MEK1/2 inhibitor with substantial human toxicity; invertebrate lifespan extension does not establish mammalian ITP confirmation or human clinical safety."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "26119340",
+      "receipt_sha256": "30fc758c23cf56a52b62916992028fb607b77e9605b949c0f4f49fabe39ccc8b",
+      "summary_from_abstract": "Slack et al. (2015 Cell) identified Ras-Erk-ETS signaling downstream of insulin/IGF-1 in Drosophila aging and reported that adult-onset administration of the MEK inhibitor trametinib extended fly lifespan via the ETS repressor Anterior open (Aop).",
+      "title": "The Ras-Erk-ETS-Signaling Pathway Is a Drug Target for Longevity.",
+      "year": 2015
+    },
+    {
+      "curated_row_lines": [
+        36
+      ],
+      "doi": "10.1016/j.cmet.2016.09.013",
+      "dossier_id": "deregulated_nutrient_sensing:pmid-28068222",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "deregulated_nutrient_sensing",
+      "journal": "Cell Metab",
+      "negative_controls_and_limits": [
+        "Replaces broken row 36 (PMID:27797883, coronary bypass grafting); single inbred mouse strain (C57BL/6N) with physiological healthspan markers — NO lifespan extension demonstrated.",
+        "Related NAD+ precursor nicotinamide riboside failed to extend lifespan in either sex in NIA ITP UM-HET3 mice (PMID:33788371); no human longevity efficacy claimed."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "28068222",
+      "receipt_sha256": "d086a313514420cc23e9e5e6536b03fc0b997a31c4807fc476c14ac52b2923d2",
+      "summary_from_abstract": "Mills et al. (2016 Cell Metab) administered oral NMN for 12 months to regular chow-fed wild-type C57BL/6N mice, reporting tissue NAD+ synthesis and mitigation of age-related weight gain, insulin sensitivity decline, lipid shifts, eye-function decline, and skeletal-muscle oxidative gene-expression changes.",
+      "title": "Long-Term Administration of Nicotinamide Mononucleotide Mitigates Age-Associated Physiological Decline in Mice.",
+      "year": 2016
+    },
+    {
+      "curated_row_lines": [
+        3
+      ],
+      "doi": "10.1038/ng1362",
+      "dossier_id": "disabled_macroautophagy:pmid-15146184",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "disabled_macroautophagy",
+      "journal": "Nat Genet",
+      "negative_controls_and_limits": [
+        "Supports mTOR-autophagy mechanism for broken row 3 in proteinopathy models; does not establish hepatic/neuronal flux restoration in normal wild-type human aging.",
+        "curated_evidence.csv row 3 stays unmodified and withheld at E0 pending owner review."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "15146184",
+      "receipt_sha256": "b16f33183fe27c38e454e7a813ff584ff6f120847a73489e537998b008800dc7",
+      "summary_from_abstract": "Ravikumar et al. (2004 Nat Genet) demonstrated that mTOR inhibition by rapamycin and CCI-779 induces macroautophagy-dependent clearance of mutant huntingtin fragments in cell, Drosophila, and transgenic mouse models, whereas autophagy inhibition reversed protection.",
+      "title": "Inhibition of mTOR induces autophagy and reduces toxicity of polyglutamine expansions in fly and mouse models of Huntington disease.",
+      "year": 2004
+    },
+    {
+      "curated_row_lines": [
+        20
+      ],
+      "doi": "10.1038/ncb2152",
+      "dossier_id": "disabled_macroautophagy:pmid-21258367",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E2_target_engagement",
+      "hallmark": "disabled_macroautophagy",
+      "journal": "Nat Cell Biol",
+      "negative_controls_and_limits": [
+        "Replaces not-found row 20 (PMID:21303889) for the AMPK-ULK1 mechanistic axis, but tests nutrient starvation rather than aged-rodent metformin liver flux directly.",
+        "Cellular biochemical pathway engagement (E2_target_engagement); does not prove oral metformin restores human organ autophagy in vivo."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "21258367",
+      "receipt_sha256": "23f8befd17dae036ca4a6078529b64b63873162741105e9392569f933e88c2a4",
+      "summary_from_abstract": "Kim et al. (2011 Nat Cell Biol) established the direct molecular signaling mechanism linking AMPK and mTOR to autophagy initiation: AMPK activates ULK1 via phosphorylation at Ser317 and Ser777 during glucose starvation, whereas high mTOR phosphorylates ULK1 Ser757 to disrupt AMPK-ULK1 interaction.",
+      "title": "AMPK and mTOR regulate autophagy through direct phosphorylation of Ulk1.",
+      "year": 2011
+    },
+    {
+      "curated_row_lines": [
+        3
+      ],
+      "doi": "10.1371/journal.pone.0025416",
+      "dossier_id": "disabled_macroautophagy:pmid-21980451",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "disabled_macroautophagy",
+      "journal": "PLoS One",
+      "negative_controls_and_limits": [
+        "Replaces unrelated row 3 (PMID:20542383, smoking/methadone study) while providing an explicit timing negative control: autophagy induction failed once late-stage pathology was established.",
+        "Transgenic Alzheimer mouse model only; curated_evidence.csv row 3 remains untouched and withheld at E0 pending owner review."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "21980451",
+      "receipt_sha256": "8dd10600dd88f8faf6bac9b9e508b0526e53ccb0cb8d53ab3bf9dfe4b8f9ad6c",
+      "summary_from_abstract": "Majumder et al. (2011 PLoS One) showed that prophylactic rapamycin initiated at 2 months in 3xTg-AD mice induced autophagy and reduced plaques, tangles, and cognitive deficits, whereas initiating rapamycin at 15 months after plaques and tangles had formed produced no benefit on pathology or cognition.",
+      "title": "Inducing autophagy by rapamycin before, but not after, the formation of plaques and tangles ameliorates cognitive deficits.",
+      "year": 2011
+    },
+    {
+      "curated_row_lines": [
+        20
+      ],
+      "doi": "10.1016/j.cmet.2020.04.015",
+      "dossier_id": "disabled_macroautophagy:pmid-32402267",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E2_target_engagement",
+      "hallmark": "disabled_macroautophagy",
+      "journal": "Cell Metab",
+      "negative_controls_and_limits": [
+        "Ex vivo human CD4+ T-cell assay rather than randomized clinical longevity trial; mitophagy-specific siRNA failed to reproduce the Th17 profile, showing pathway specificity limits.",
+        "Graded E2_target_engagement; curated_evidence.csv row 20 stays untouched at E0 pending owner review."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "32402267",
+      "receipt_sha256": "98fa4aa65065f91913dce39ed6e23bc204be08d068490ea40ebdc01d060606aa",
+      "summary_from_abstract": "Bharath et al. (2020 Cell Metab) reported that CD4+ T cells from older lean normoglycemic adults display autophagy and mitochondrial defects linked to a Th17 inflammaging profile, and metformin treatment enhanced T-cell autophagy and mitochondrial bioenergetics while autophagy siRNA reproduced the Th17 defect.",
+      "title": "Metformin Enhances Autophagy and Normalizes Mitochondrial Function to Alleviate Aging-Associated Inflammation.",
+      "year": 2020
+    },
+    {
+      "curated_row_lines": [
+        3,
+        17,
+        20,
+        35,
+        48
+      ],
+      "doi": "10.1080/15548627.2020.1797280",
+      "dossier_id": "disabled_macroautophagy:pmid-33634751",
+      "e4_claim_allowed": false,
+      "entry_role": "methodology_assay_limit",
+      "evidence_depth_candidate": "E1_in_vitro_or_correlative",
+      "hallmark": "disabled_macroautophagy",
+      "journal": "Autophagy",
+      "negative_controls_and_limits": [
+        "Methodological negative-control guardrail: LC3-II buildup without lysosomal-turnover flux controls (e.g., bafilomycin A1 clamp) cannot distinguish autophagy induction from blocked degradation.",
+        "Many autophagy-related proteins participate in noncanonical pathways and apoptosis; single-marker assays in curated rows 3, 17, 20, 35, and 48 require flux verification."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "33634751",
+      "receipt_sha256": "e4fedaaa581385b15b8c27c8c4d162da400041c7e40f487e591c67a0c9bf1754",
+      "summary_from_abstract": "Klionsky et al. (2021 Autophagy, 4th edition) provide community consensus guidelines for monitoring autophagy, emphasizing that no single static marker (such as LC3-II accumulation alone, which can reflect blocked lysosomal turnover rather than induced flux) suffices without orthogonal flux controls (e.g., lysosomal inhibitors like bafilomycin A1) and multi-gene genetic perturbation across distinct pathway steps.",
+      "title": "Guidelines for the use and interpretation of assays for monitoring autophagy (4th edition)1.",
+      "year": 2021
+    },
+    {
+      "curated_row_lines": [
+        42
+      ],
+      "doi": "10.7554/eLife.27014",
+      "dossier_id": "dysbiosis:pmid-28826469",
+      "e4_claim_allowed": false,
+      "entry_role": "independent_diversity_study",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "dysbiosis",
+      "journal": "Elife",
+      "negative_controls_and_limits": [
+        "Independent non-acarbose aging microbiome study diversifying single-edge row 42; short-lived teleost fish model with aquatic housing and antibiotic pre-treatment confounding.",
+        "Does not establish mammalian or human causality, transferability, or safe clinical microbiota transplantation."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "28826469",
+      "receipt_sha256": "398ef479ad77639ec09f8eeb79676c41c171089fe1258d80c82212b6effa34c3",
+      "summary_from_abstract": "Smith et al. (2017 eLife) recolonized middle-aged African turquoise killifish (Nothobranchius furzeri) with gut microbiota from young donors, reporting lifespan extension, delayed behavioral decline, and preserved microbial diversity compared with aged controls.",
+      "title": "Regulation of life span by the gut microbiota in the short-lived African turquoise killifish.",
+      "year": 2017
+    },
+    {
+      "curated_row_lines": [
+        42
+      ],
+      "doi": "10.1038/s41591-019-0504-5",
+      "dossier_id": "dysbiosis:pmid-31332389",
+      "e4_claim_allowed": false,
+      "entry_role": "independent_diversity_study",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "dysbiosis",
+      "journal": "Nat Med",
+      "negative_controls_and_limits": [
+        "Independent non-acarbose mammalian study, but conducted in accelerated-progeria mouse models rather than normal wild-type aging.",
+        "Murine FMT studies remain sensitive to diet, vivarium facility microbiota, cohousing/coprophagy, and donor selection; no human interventional longevity outcome."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "31332389",
+      "receipt_sha256": "4565b3568f9630f7bcab9d42e356d73f9de52c387c6be97368078e6bdd4bfb06",
+      "summary_from_abstract": "Barcena et al. (2019 Nat Med) documented intestinal dysbiosis in two progeroid mouse models and human progeria patients and showed that wild-type fecal microbiota transplantation or Akkermansia muciniphila transfer extended healthspan and lifespan in the progeroid mice alongside secondary bile-acid restoration.",
+      "title": "Healthspan and lifespan extension by fecal microbiota transplantation into progeroid mice.",
+      "year": 2019
+    },
+    {
+      "curated_row_lines": [
+        42
+      ],
+      "doi": "10.1038/s42255-021-00348-0",
+      "dossier_id": "dysbiosis:pmid-33619379",
+      "e4_claim_allowed": false,
+      "entry_role": "independent_diversity_study",
+      "evidence_depth_candidate": "E1_in_vitro_or_correlative",
+      "hallmark": "dysbiosis",
+      "journal": "Nat Metab",
+      "negative_controls_and_limits": [
+        "Strictly observational human cohort association (E1_in_vitro_or_correlative): confounded by diet, polypharmacy, antibiotics, institutionalization, physical mobility, and reverse causation.",
+        "Demonstrates correlation, NOT causal microbiome-driven longevity extension in humans."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "33619379",
+      "receipt_sha256": "876b87c371536f43eaed7ef3c4ead0ff9d9dd8dae3d22298d4bdec71e918a92e",
+      "summary_from_abstract": "Wilmanski et al. (2021 Nat Metab) analyzed >9,000 individuals across three human cohorts and found that mid-to-late-life gut microbiome compositional uniqueness (depletion of core Bacteroides dominance) correlated with circulating microbial amino-acid metabolites and lower 4-year mortality in adults over ~80 years.",
+      "title": "Gut microbiome pattern reflects healthy ageing and predicts survival in humans.",
+      "year": 2021
+    },
+    {
+      "curated_row_lines": [
+        22
+      ],
+      "doi": "10.1038/nature12586",
+      "dossier_id": "epigenetic_alterations:pmid-24025773",
+      "e4_claim_allowed": false,
+      "entry_role": "negative_control_safety_limit",
+      "evidence_depth_candidate": "E0_hypothesis_or_slogan",
+      "hallmark": "epigenetic_alterations",
+      "journal": "Nature",
+      "negative_controls_and_limits": [
+        "Primary-source reprogramming safety limit (assigned E0_hypothesis_or_slogan for therapeutic benefit): illustrates severe tumorigenic/teratoma risk of in vivo epigenetic reprogramming.",
+        "Reinforces strict E1 cap on epigenetic_alterations and forbids extrapolating chromatin/methylation resets to safe functional rejuvenation."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "24025773",
+      "receipt_sha256": "af7cb1131a948d76fe21b1ce8c3c7d95aa8c1142d57eeaa5c8f76524b253643e",
+      "summary_from_abstract": "Abad et al. (2013 Nature) showed that transitory in vivo induction of Oct4, Sox2, Klf4, and c-Myc (OSKM) in adult mice drove dedifferentiation and multi-organ teratomas accompanied by circulating totipotent-like iPS cells.",
+      "title": "Reprogramming in vivo produces teratomas and iPS cells with totipotency features.",
+      "year": 2013
+    },
+    {
+      "curated_row_lines": [
+        22
+      ],
+      "doi": "10.1111/acel.13028",
+      "dossier_id": "epigenetic_alterations:pmid-31496122",
+      "e4_claim_allowed": false,
+      "entry_role": "negative_control_confounding",
+      "evidence_depth_candidate": "E1_in_vitro_or_correlative",
+      "hallmark": "epigenetic_alterations",
+      "journal": "Aging Cell",
+      "negative_controls_and_limits": [
+        "Included strictly as an explicit confounding case study for row 22 (capped at E1_in_vitro_or_correlative): tiny uncontrolled single-arm pilot (n=9) with multi-drug co-administration that CANNOT isolate metformin.",
+        "No placebo control, no clinical mortality/morbidity endpoint, and epigenetic-clock deceleration does NOT establish functional rejuvenation or lifespan extension."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "31496122",
+      "receipt_sha256": "16efb4abf0ef0b3a635f522ac6ce2c6bf4e10547acbca8d5139f41e31d6e1a01",
+      "summary_from_abstract": "Fahy et al. (2019 Aging Cell) reported a 1-year human pilot (TRIIM) combining multiple agents (including metformin alongside recombinant growth hormone and DHEA) with reported 1.5-to-2.5-year shifts on four epigenetic clocks and GrimAge.",
+      "title": "Reversal of epigenetic aging and immunosenescent trends in humans.",
+      "year": 2019
+    },
+    {
+      "curated_row_lines": [
+        22
+      ],
+      "doi": "10.1186/s13059-019-1824-y",
+      "dossier_id": "epigenetic_alterations:pmid-31767039",
+      "e4_claim_allowed": false,
+      "entry_role": "methodology_assay_limit",
+      "evidence_depth_candidate": "E1_in_vitro_or_correlative",
+      "hallmark": "epigenetic_alterations",
+      "journal": "Genome Biol",
+      "negative_controls_and_limits": [
+        "Strictly capped at E1_in_vitro_or_correlative: epigenetic clocks are correlative molecular estimators and NEVER functional proof of rejuvenation.",
+        "Bulk blood/PBMC methylation shifts are heavily confounded by immune cell-type proportions; curated_evidence.csv row 22 (broken PMID:32130836) remains unmodified at E0."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "31767039",
+      "receipt_sha256": "5814069a0dad6dc1b845fe40ee8fb06bf1a28894a5e3f3f3e10b9a45d1f90cc2",
+      "summary_from_abstract": "Bell et al. (2019 Genome Biol) reviewed DNA methylation aging clocks, noting high chronological-age correlation while detailing major unresolved challenges: unknown causal drivers, single-cell and tissue-composition confounding, population diversity gaps, and unproven clinical biomarker utility.",
+      "title": "DNA methylation aging clocks: challenges and recommendations.",
+      "year": 2019
+    },
+    {
+      "curated_row_lines": [
+        22
+      ],
+      "doi": "10.1038/s43587-022-00220-0",
+      "dossier_id": "epigenetic_alterations:pmid-37034474",
+      "e4_claim_allowed": false,
+      "entry_role": "methodology_assay_limit",
+      "evidence_depth_candidate": "E1_in_vitro_or_correlative",
+      "hallmark": "epigenetic_alterations",
+      "journal": "Nat Aging",
+      "negative_controls_and_limits": [
+        "Strictly capped at E1_in_vitro_or_correlative: demonstrates decoupling between methylation-clock readouts and multiple core aging hallmarks in primary human cells.",
+        "In vitro human-cell characterization only; confirms epigenetic clocks != functional rejuvenation."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "37034474",
+      "receipt_sha256": "993187e47a66bff99cffcdcbfaf589e82f0743d45fb56301dc440efa66cfbc96",
+      "summary_from_abstract": "Kabacik et al. (2022 Nat Aging) tested primary human cells and found epigenetic clock progression is mechanistically distinct from cellular senescence, telomere attrition, and genomic instability, while associating with nutrient sensing, mitochondrial activity, and stem-cell composition.",
+      "title": "The relationship between epigenetic age and the hallmarks of aging in human cells.",
+      "year": 2022
+    },
+    {
+      "curated_row_lines": [
+        22
+      ],
+      "doi": "10.1038/s43587-023-00557-0",
+      "dossier_id": "epigenetic_alterations:pmid-38243142",
+      "e4_claim_allowed": false,
+      "entry_role": "methodology_assay_limit",
+      "evidence_depth_candidate": "E1_in_vitro_or_correlative",
+      "hallmark": "epigenetic_alterations",
+      "journal": "Nat Aging",
+      "negative_controls_and_limits": [
+        "Strictly capped at E1_in_vitro_or_correlative: directly exposes why lowering a composite methylation clock cannot be interpreted as causal damage reversal without separating adaptive CpGs.",
+        "Genetic Mendelian-randomization inference remains statistical and observational rather than an interventional clinical longevity trial."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "38243142",
+      "receipt_sha256": "e2cce064f43528ae86b11e2b274db74ea6855fc92506bab8932cee40d596a654",
+      "summary_from_abstract": "Ying et al. (2024 Nat Aging) applied epigenome-wide Mendelian randomization and found that existing epigenetic clocks and age-related differential DNA methylation are NOT enriched in putatively causal aging CpGs, motivating separation of damaging (DamAge) and protective/adaptive (AdaptAge) methylation signals.",
+      "title": "Causality-enriched epigenetic age uncouples damage and adaptation.",
+      "year": 2024
+    },
+    {
+      "curated_row_lines": [
+        5
+      ],
+      "doi": "10.1038/ng1362",
+      "dossier_id": "loss_of_proteostasis:pmid-15146184",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "loss_of_proteostasis",
+      "journal": "Nat Genet",
+      "negative_controls_and_limits": [
+        "Replaces not-found row 5 (PMID:24095454); curated_evidence.csv row 5 remains untouched and withheld at E0 pending owner review.",
+        "Monogenic polyglutamine proteinopathy models (fly and transgenic mouse), not normal human aging; CCI-779/rapamycin carry known metabolic and immune side-effect liabilities."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "15146184",
+      "receipt_sha256": "b16f33183fe27c38e454e7a813ff584ff6f120847a73489e537998b008800dc7",
+      "summary_from_abstract": "Ravikumar et al. (2004 Nat Genet) showed that mTOR sequestration or pharmacological inhibition with rapamycin (in cells and flies) and analog CCI-779 (in transgenic Huntington disease mice) induced autophagic clearance of polyglutamine aggregates, attenuated cell death, and improved performance across four mouse behavioral tasks.",
+      "title": "Inhibition of mTOR induces autophagy and reduces toxicity of polyglutamine expansions in fly and mouse models of Huntington disease.",
+      "year": 2004
+    },
+    {
+      "curated_row_lines": [
+        5
+      ],
+      "doi": "10.1371/journal.pone.0009979",
+      "dossier_id": "loss_of_proteostasis:pmid-20376313",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "loss_of_proteostasis",
+      "journal": "PLoS One",
+      "negative_controls_and_limits": [
+        "Transgenic amyloid-overexpression mouse model only; note negative timing control in Majumder et al. (2011 PLoS One, PMID:21980451) where rapamycin had zero effect once plaques and tangles were already established.",
+        "Autophagy increase was absent in non-transgenic control mice in this protocol; does not establish clinical dementia prevention or human proteostasis benefit."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "20376313",
+      "receipt_sha256": "d93440c1d6ac77efc72d794c368f68c1f46600fc5f43ceca559c3af8702a78d1",
+      "summary_from_abstract": "Spilman et al. (2010 PLoS One) reported that long-term rapamycin administration in PDAPP transgenic Alzheimer's-model mice lowered brain Abeta42 levels, increased neuronal autophagy in transgenic (but not non-transgenic) mice, and prevented cognitive deficits.",
+      "title": "Inhibition of mTOR by rapamycin abolishes cognitive deficits and reduces amyloid-beta levels in a mouse model of Alzheimer's disease.",
+      "year": 2010
+    },
+    {
+      "curated_row_lines": [
+        24
+      ],
+      "doi": "10.1016/j.molcel.2019.08.005",
+      "dossier_id": "loss_of_proteostasis:pmid-31474573",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "loss_of_proteostasis",
+      "journal": "Mol Cell",
+      "negative_controls_and_limits": [
+        "Replaces broken row 24 (PMID:33005886, unrelated C. elegans RNA-seq); curated_evidence.csv row 24 stays untouched and withheld at E0 pending owner review.",
+        "Endpoints are murine adaptive memory B-cell and ex vivo human lymphocyte responses, not randomized human clinical longevity or whole-body proteostasis survival.",
+        "Polyamine metabolism is pleiotropic; translation-factor eIF5A/TFEB modulation requires full-text selectivity and safety assessment."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "31474573",
+      "receipt_sha256": "8d66db729de060a12f9fde05506d80faf9bb34e20cc92e8b8cb93b2fbecb95fb",
+      "summary_from_abstract": "Zhang et al. (2019 Mol Cell) demonstrated that endogenous spermidine drives hypusination of translation factor eIF5A, enabling synthesis of the autophagy/lysosomal regulator TFEB; spermidine supplementation restored this translation-autophagy axis in vivo in aged mice and improved old human memory B-cell responses ex vivo.",
+      "title": "Polyamines Control eIF5A Hypusination, TFEB Translation, and Autophagy to Reverse B Cell Senescence.",
+      "year": 2019
+    },
+    {
+      "curated_row_lines": [
+        24
+      ],
+      "doi": "10.7554/eLife.57950",
+      "dossier_id": "loss_of_proteostasis:pmid-33317695",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E2_target_engagement",
+      "hallmark": "loss_of_proteostasis",
+      "journal": "Elife",
+      "negative_controls_and_limits": [
+        "Human vaccine component is observational correlation and spermidine rescue was performed ex vivo on isolated donor T cells rather than a randomized human intervention trial.",
+        "Graded E2_target_engagement (mechanistic pathway engagement in primary human cells); curated_evidence.csv row 24 stays unmodified at E0 pending owner review."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "33317695",
+      "receipt_sha256": "58dc868f055e711a9b61d8612eade0200f54e739314146314a740bd60dba051f",
+      "summary_from_abstract": "Alsaleh et al. (2020 eLife) reported that endogenous spermidine declines in human T cells with age, maintains T-cell autophagy via eIF5A and TFEB, correlates with RSV vaccine IFN-gamma responses in older volunteers, and recovers autophagy and function in aged donor T cells treated ex vivo.",
+      "title": "Autophagy in T cells from aged donors is maintained by spermidine and correlates with function and vaccine responses.",
+      "year": 2020
+    },
+    {
+      "curated_row_lines": [
+        47
+      ],
+      "doi": "10.2337/db07-1552",
+      "dossier_id": "mitochondrial_dysfunction:pmid-18285556",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "mitochondrial_dysfunction",
+      "journal": "Diabetes",
+      "negative_controls_and_limits": [
+        "Replaces broken row 47 (PMID:22086884, renal cell carcinoma/lead genetics); metabolic-stress rodent/myotube model rather than wild-type mammalian aging.",
+        "Parent berberine exhibited low oral bioavailability compared with dihydroberberine; complex I inhibition is a metabolic stress mechanism requiring safety bounds."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "18285556",
+      "receipt_sha256": "54ea0eddad05452bfa0aa3c910536cc18540f890ed627ca307a4a0815f568c86",
+      "summary_from_abstract": "Turner et al. (2008 Diabetes) showed berberine inhibited mitochondrial respiratory complex I in L6 myotubes and isolated muscle mitochondria to activate AMPK independently of LKB1/CAMKKbeta, while dihydroberberine improved oral bioavailability and adiposity/insulin-resistance endpoints in high-fat-fed rodents.",
+      "title": "Berberine and its more biologically available derivative, dihydroberberine, inhibit mitochondrial respiratory complex I: a mechanism for the action of berberine to activate AMP-activated protein kinase and improve insulin action.",
+      "year": 2008
+    },
+    {
+      "curated_row_lines": [
+        37
+      ],
+      "doi": "10.1016/j.cell.2013.11.037",
+      "dossier_id": "mitochondrial_dysfunction:pmid-24360282",
+      "e4_claim_allowed": false,
+      "entry_role": "needs_reading_verified",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "mitochondrial_dysfunction",
+      "journal": "Cell",
+      "negative_controls_and_limits": [
+        "Resolves needs_reading row 37 with an essential negative functional control directly from PMC4076149: 1-week NMN did NOT improve muscle strength (data not shown).",
+        "Short-term intraperitoneal mouse biochemical assay only; no lifespan test and no clinical human muscle-strength benefit demonstrated."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "24360282",
+      "receipt_sha256": "79b753d961a00efa13efecec7d325782e178af0a7fd65ab565d22f2b209155f7",
+      "summary_from_abstract": "Gomes et al. (2013 Cell; PMC4076149 verified) linked declining nuclear NAD+ to a pseudohypoxic HIF-1alpha state impairing mtDNA-encoded OXPHOS subunits; 1-week intraperitoneal NMN in 22-month-old mice restored gastrocnemius biochemical OXPHOS expression and ATP content in a SIRT1-dependent manner, while explicitly failing to improve muscle strength.",
+      "title": "Declining NAD(+) induces a pseudohypoxic state disrupting nuclear-mitochondrial communication during aging.",
+      "year": 2013
+    },
+    {
+      "curated_row_lines": [
+        45
+      ],
+      "doi": "10.1038/s42255-019-0073-4",
+      "dossier_id": "mitochondrial_dysfunction:pmid-32694802",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E2_target_engagement",
+      "hallmark": "mitochondrial_dysfunction",
+      "journal": "Nat Metab",
+      "negative_controls_and_limits": [
+        "Replaces broken row 45 (PMID:31190014, tropospheric ozone isotopes); strictly E2_target_engagement (4-week safety and transcriptional/metabolite biomarker trial).",
+        "Short 4-week surrogate biomarker trial — does NOT establish physical performance gain, disease prevention, or human longevity extension."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "32694802",
+      "receipt_sha256": "3744eaec59d0a7947fd3dd9a80e050e37694f537f8961587573e9688a7f03c4f",
+      "summary_from_abstract": "Andreux et al. (2019 Nat Metab) reported a 4-week first-in-human trial of oral urolithin A in healthy sedentary elderly adults demonstrating primary safety/bioavailability and secondary modulation of plasma acylcarnitines and skeletal-muscle mitochondrial gene expression.",
+      "title": "The mitophagy activator urolithin A is safe and induces a molecular signature of improved mitochondrial and cellular health in humans.",
+      "year": 2019
+    },
+    {
+      "curated_row_lines": [
+        6
+      ],
+      "doi": "10.1126/scisignal.2000559",
+      "dossier_id": "stem_cell_exhaustion:pmid-19934433",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "stem_cell_exhaustion",
+      "journal": "Sci Signal",
+      "negative_controls_and_limits": [
+        "Replaces broken row 6 (PMID:19864835, iron nutrition in infancy); murine HSC model only — curated_evidence.csv row 6 remains untouched at E0 pending owner review.",
+        "Chronic mTOR inhibition carries immunosuppressive, metabolic, and reproductive trade-offs documented in studies/rapamycin-selectivity-2026-10-09/."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "19934433",
+      "receipt_sha256": "d79712e47c9ec269e00fdc89498ee1dc3af416b4f95d86c7e203c5165d4bda92",
+      "summary_from_abstract": "Chen et al. (2009 Sci Signal) found elevated mTOR activity in aged mouse HSCs, showed Tsc1 deletion mimicked HSC aging (elevated p16Ink4a/p19Arf/p21Cip1, impaired reconstitution), and reported rapamycin in old mice restored HSC self-renewal, hematopoiesis, influenza vaccination survival, and lifespan.",
+      "title": "mTOR regulation and therapeutic rejuvenation of aging hematopoietic stem cells.",
+      "year": 2009
+    },
+    {
+      "curated_row_lines": [
+        32
+      ],
+      "doi": "10.1038/nm.4010",
+      "dossier_id": "stem_cell_exhaustion:pmid-26657143",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "stem_cell_exhaustion",
+      "journal": "Nat Med",
+      "negative_controls_and_limits": [
+        "Replaces broken row 32 (PMID:26711582, archaeal lake waters); murine stem-cell senolysis model only.",
+        "On-target BCL-xL inhibition causes severe platelet apoptosis (thrombocytopenia) in humans, creating a major clinical safety barrier."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "26657143",
+      "receipt_sha256": "916760bd5d527b7f5a1944d7f55ee492670675632d76d3ce6bd89ed409f3bc4d",
+      "summary_from_abstract": "Chang et al. (2016 Nat Med) showed oral ABT263 (navitoclax) cleared senescent bone-marrow HSCs and muscle stem cells in sublethally irradiated and normally aged mice, mitigating radiation-induced premature hematopoietic aging.",
+      "title": "Clearance of senescent cells by ABT263 rejuvenates aged hematopoietic stem cells in mice.",
+      "year": 2016
+    },
+    {
+      "curated_row_lines": [
+        57,
+        58
+      ],
+      "doi": "10.1093/emboj/20.11.2619",
+      "dossier_id": "telomere_attrition:pmid-11387197",
+      "e4_claim_allowed": false,
+      "entry_role": "negative_control_safety_limit",
+      "evidence_depth_candidate": "E0_hypothesis_or_slogan",
+      "hallmark": "telomere_attrition",
+      "journal": "EMBO J",
+      "negative_controls_and_limits": [
+        "Primary-source oncogenesis negative control illustrating proliferation and tumorigenesis risks of telomerase upregulation independent of telomere crisis.",
+        "Assigned E0_hypothesis_or_slogan for therapeutic efficacy; documents safety boundary for any telomerase-activating strategy."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "11387197",
+      "receipt_sha256": "f936473bd94477c2847e101aa23798b72d3f386e4414e97580151d8a6df7816d",
+      "summary_from_abstract": "Gonzalez-Suarez et al. (2001 EMBO J) targeted mTERT overexpression to basal keratinocytes via the K5 promoter; transgenic epidermis exhibited normal baseline telomere length yet hyper-responsiveness to phorbol esters and heightened skin tumor susceptibility under chemical carcinogenesis.",
+      "title": "Increased epidermal tumors and increased skin wound healing in transgenic mice overexpressing the catalytic subunit of telomerase, mTERT, in basal keratinocytes.",
+      "year": 2001
+    },
+    {
+      "curated_row_lines": [
+        57,
+        58
+      ],
+      "doi": "10.1073/pnas.112515399",
+      "dossier_id": "telomere_attrition:pmid-12034875",
+      "e4_claim_allowed": false,
+      "entry_role": "negative_control_safety_limit",
+      "evidence_depth_candidate": "E0_hypothesis_or_slogan",
+      "hallmark": "telomere_attrition",
+      "journal": "Proc Natl Acad Sci U S A",
+      "negative_controls_and_limits": [
+        "Primary-source oncogenesis negative control demonstrating that enforced telomerase activity can promote spontaneous malignancy even when telomere reserve is ample.",
+        "Assigned E0_hypothesis_or_slogan for therapeutic benefit because this record documents tumor-promotion hazard rather than a safe intervention."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "12034875",
+      "receipt_sha256": "3f4205cfa1aa7339e7159a054538087c0779c03b649ce3bb95cfa049fba2c5b7",
+      "summary_from_abstract": "Artandi et al. (2002 PNAS) generated transgenic mice with broad constitutive mTERT expression; although telomerase activity increased and MEF telomeres lengthened, culture arrest was not prevented and aged female transgenics developed spontaneous mammary intraepithelial neoplasia and invasive mammary carcinomas.",
+      "title": "Constitutive telomerase expression promotes mammary carcinomas in aging mice.",
+      "year": 2002
+    },
+    {
+      "curated_row_lines": [
+        57
+      ],
+      "doi": "10.1023/a:1025493705728",
+      "dossier_id": "telomere_attrition:pmid-12937682",
+      "e4_claim_allowed": false,
+      "entry_role": "provenance_cross_reference",
+      "evidence_depth_candidate": "E0_hypothesis_or_slogan",
+      "hallmark": "telomere_attrition",
+      "journal": "Bull Exp Biol Med",
+      "negative_controls_and_limits": [
+        "Held strictly at E0_hypothesis_or_slogan pending independent multi-laboratory replication and full-text assay inspection; curated_evidence.csv Epitalon rows 57-58 remain E0.",
+        "Single-group cultured fetal fibroblast report without independent ITP mammalian lifespan verification, oncogenesis assessment, or human clinical trial evidence."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "12937682",
+      "receipt_sha256": "b7846b60afe6b56c922b2a97667d1ce14c8febfdcd76bdecb70df1b8c5cbffc2",
+      "summary_from_abstract": "Khavinson et al. (2003 Bull Exp Biol Med) is a brief single-group in vitro report claiming Epithalon peptide induced TERT expression, telomerase activity, and telomere elongation in cultured human fetal fibroblasts — the apparent paper intended by row 57 instead of the mismatched SHR mouse citation PMID:14501183.",
+      "title": "Epithalon peptide induces telomerase activity and telomere elongation in human somatic cells.",
+      "year": 2003
+    },
+    {
+      "curated_row_lines": [
+        57,
+        58
+      ],
+      "doi": "10.1002/emmm.201200245",
+      "dossier_id": "telomere_attrition:pmid-22585399",
+      "e4_claim_allowed": false,
+      "entry_role": "primary_replacement",
+      "evidence_depth_candidate": "E3_in_vivo_model",
+      "hallmark": "telomere_attrition",
+      "journal": "EMBO Mol Med",
+      "negative_controls_and_limits": [
+        "Viral AAV9-mTERT gene therapy in laboratory mice — NOT Epitalon and NOT an oral small molecule; curated_evidence.csv Epitalon rows 57-58 remain E0.",
+        "Laboratory mice carry much longer baseline telomeres than humans; murine AAV9-mTERT outcomes do not establish human safety, vector durability, or clinical longevity benefit.",
+        "Oncogenesis risk remains a central boundary: constitutive transgenic mTERT promotes spontaneous mammary carcinomas (PMID:12034875) and carcinogen-induced epidermal tumors (PMID:11387197).",
+        "Single-laboratory mouse study lacking independent multi-site NIA ITP replication; owner review pending."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "22585399",
+      "receipt_sha256": "25d468e29b298c65b2829ce4457cae15ba0c5bdf86bddf115e7c5df4fd97760b",
+      "summary_from_abstract": "Bernardes de Jesus et al. (2012 EMBO Mol Med) tested wide-tropism AAV9 mouse TERT gene therapy in 1- and 2-year-old mice, reporting improved metabolic, bone, and neuromuscular measures and median lifespan increases of 24% and 13% without elevated cancer incidence relative to controls; catalytically inactive TERT failed to reproduce these effects.",
+      "title": "Telomerase gene therapy in adult and old mice delays aging and increases longevity without increasing cancer.",
+      "year": 2012
+    },
+    {
+      "curated_row_lines": [
+        57,
+        58
+      ],
+      "doi": "10.1371/journal.pone.0113747",
+      "dossier_id": "telomere_attrition:pmid-25409313",
+      "e4_claim_allowed": false,
+      "entry_role": "methodology_assay_limit",
+      "evidence_depth_candidate": "E1_in_vitro_or_correlative",
+      "hallmark": "telomere_attrition",
+      "journal": "PLoS One",
+      "negative_controls_and_limits": [
+        "Assay-denominator methodology boundary: bulk leukocyte qPCR T/S ratios suffer high inter-assay variance and poor agreement with Southern-blot TRF.",
+        "Changes in bulk leukocyte telomere assays can reflect white-blood-cell subset shifts rather than somatic telomere lengthening."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "25409313",
+      "receipt_sha256": "cfdb209d2599bf9963a1b2f37e75803a073d902174e83fbe0747d0821dcc2d8d",
+      "summary_from_abstract": "Gutierrez-Rodrigues et al. (2014 PLoS One) directly compared leukocyte telomere length assays against Southern-blot TRF in healthy subjects and telomeropathy patients: Flow-FISH agreed well with TRF (R^2 0.51-0.60, inter-assay CV 9.6%), whereas qPCR showed modest-to-low TRF correlation (R^2 0.20-0.35), poor Bland-Altman agreement, higher inter-assay CV (16%), and 40% sensitivity for sub-10th-percentile telomeres.",
+      "title": "Direct comparison of flow-FISH and qPCR as diagnostic tests for telomere length measurement in humans.",
+      "year": 2014
+    },
+    {
+      "curated_row_lines": [
+        57,
+        58
+      ],
+      "doi": "10.1098/rstb.2016.0451",
+      "dossier_id": "telomere_attrition:pmid-29335378",
+      "e4_claim_allowed": false,
+      "entry_role": "methodology_assay_limit",
+      "evidence_depth_candidate": "E1_in_vitro_or_correlative",
+      "hallmark": "telomere_attrition",
+      "journal": "Philos Trans R Soc Lond B Biol Sci",
+      "negative_controls_and_limits": [
+        "Assay-denominator methodology review: mean telomere length fails to resolve the critical shortest-telomere tail that drives DNA damage responses.",
+        "Methodology comparison only; does not establish efficacy for any pharmacological or gene-therapy intervention."
+      ],
+      "owner_review_status": "pending",
+      "pmid": "29335378",
+      "receipt_sha256": "fd604eb430858763c4276eba7a2a174df098ef207e9dba07b4bae83f98df833a",
+      "summary_from_abstract": "Lai, Wright, and Shay (2018 Philos Trans R Soc Lond B) compared Q-PCR, TRF, Q-FISH, STELA, and TeSLA, emphasizing that common methods report average or relative telomere length whereas the shortest critically eroded telomeres trigger DNA-damage TIFs and replicative arrest.",
+      "title": "Comparison of telomere length measurement methods.",
+      "year": 2018
+    }
+  ],
+  "hallmarks_covered": [
+    "altered_intercellular_communication",
+    "cellular_senescence",
+    "chronic_inflammation",
+    "deregulated_nutrient_sensing",
+    "disabled_macroautophagy",
+    "dysbiosis",
+    "epigenetic_alterations",
+    "loss_of_proteostasis",
+    "mitochondrial_dysfunction",
+    "stem_cell_exhaustion",
+    "telomere_attrition"
+  ],
+  "inputs": {
+    "citation_audit_json": {
+      "audit_date": "2026-10-07",
+      "path": "src/atlas/data/citation_audit.json",
+      "sha256": "75ce0e1d440a2b099425e81aa603f52f37747296a2ad79394912dfd5c6b1c5b3"
+    },
+    "curated_evidence_csv": {
+      "path": "data/curated/curated_evidence.csv",
+      "rows": 57,
+      "sha256_lf": "1dbdc80c47d138bbc41b89872346dbdb7961ecc4f41fb54d7352e0118c6fecad"
+    },
+    "fetch_receipts_json": {
+      "path": "docs/hallmark-evidence-dossiers-2026-12-02/FETCH_RECEIPTS.json",
+      "receipt_count": 42,
+      "sha256": "d2621b9854b400d57ba55255b618766867e6048afed89128eaafe4b87dd8b0ee"
+    }
+  },
+  "needs_reading_resolutions": [
+    {
+      "atlas_hallmark": "mitochondrial_dysfunction",
+      "cited_pmid": "24360282",
+      "compound_name": "Nicotinamide mononucleotide",
+      "curated_csv_status": "unmodified_withheld_at_E0",
+      "doi": "10.1016/j.cell.2013.11.037",
+      "journal": "Cell",
+      "owner_review_status": "pending",
+      "receipt_sha256": "79b753d961a00efa13efecec7d325782e178af0a7fd65ab565d22f2b209155f7",
+      "replacement_pmids": [],
+      "resolution_summary": "Abstract (Gomes et al., 2013 Cell) reports declining nuclear NAD+ induces a pseudohypoxic HIF-1alpha state that reduces mtDNA-encoded OXPHOS subunits, and raising NAD+ in old mice restores mitochondrial function in a SIRT1-dependent manner, though NMN, skeletal muscle, and the 1-week duration are not named in the abstract. Verification against PMC4076149 confirms 1-week intraperitoneal NMN treatment in 22-month-old mice restored gastrocnemius biochemical OXPHOS markers and ATP content, but the authors explicitly reported no improvement in muscle strength (data not shown) and conducted no lifespan trial. Substantiates the narrow biochemical mouse muscle endpoint only, not functional strength recovery or human benefit.",
+      "scenario_hallmark": "mitochondrial_dysfunction",
+      "source_row_line": 37,
+      "title": "Declining NAD(+) induces a pseudohypoxic state disrupting nuclear-mitochondrial communication during aging.",
+      "verdict": "partially_substantiated_biochemical_only",
+      "year": 2013
+    },
+    {
+      "atlas_hallmark": "nutrient_sensing",
+      "cited_pmid": "15545992",
+      "compound_name": "Berberine",
+      "curated_csv_status": "unmodified_withheld_at_E0",
+      "doi": "10.1172/JCI23586",
+      "journal": "J Clin Invest",
+      "owner_review_status": "pending",
+      "receipt_sha256": "05b55c3a15affa04665b6ec0b13383bb960c768fbaa2a41be8df08178e914dc9",
+      "replacement_pmids": [
+        "16873688"
+      ],
+      "resolution_summary": "Abstract (Shuldiner and McLenithan, 2004 J Clin Invest, publication type: Comment) is a general commentary on PGC-1alpha/PGC-1beta and the Randle cycle in type 2 diabetes pathophysiology. It contains zero mention of berberine or db/db mice and does NOT substantiate row 46. Replaced in DOSSIERS.json by Lee et al. (2006 Diabetes, PMID:16873688), which directly tests berberine AMPK activation and glucose tolerance in db/db mice.",
+      "scenario_hallmark": "deregulated_nutrient_sensing",
+      "source_row_line": 46,
+      "title": "Genes and pathophysiology of type 2 diabetes: more than just the Randle cycle all over again.",
+      "verdict": "does_not_substantiate",
+      "year": 2004
+    },
+    {
+      "atlas_hallmark": "chronic_inflammation",
+      "cited_pmid": "19149749",
+      "compound_name": "Curcumin",
+      "curated_csv_status": "unmodified_withheld_at_E0",
+      "doi": "10.2174/187221309787158371",
+      "journal": "Recent Pat Inflamm Allergy Drug Discov",
+      "owner_review_status": "pending",
+      "receipt_sha256": "ad6ae7d2a3d8d265128fb5b37af39c02ae2c6f0f95ab752d7e8012ce16293e1d",
+      "replacement_pmids": [
+        "10477620"
+      ],
+      "resolution_summary": "Abstract (Khansari et al., 2009 Recent Pat Inflamm Allergy Drug Discov, publication type: Review) is a general review of chronic inflammation, oxidative stress, free radicals, and antioxidant patents in cancer and age-related disease. It contains zero mention of curcumin, IKK, or NF-kB p65 nuclear translocation and does NOT substantiate row 49. Replaced in DOSSIERS.json by Jobin et al. (1999 J Immunol, PMID:10477620), an in vitro epithelial cell-line study with explicit PAINS and poor-bioavailability caveats.",
+      "scenario_hallmark": "chronic_inflammation",
+      "source_row_line": 49,
+      "title": "Chronic inflammation and oxidative stress as a major cause of age-related diseases and cancer.",
+      "verdict": "does_not_substantiate",
+      "year": 2009
+    },
+    {
+      "atlas_hallmark": "telomere_attrition",
+      "cited_pmid": "14501183",
+      "compound_name": "Epitalon",
+      "curated_csv_status": "unmodified_withheld_at_E0",
+      "doi": "10.1023/a:1025114230714",
+      "journal": "Biogerontology",
+      "owner_review_status": "pending",
+      "receipt_sha256": "2de7acf2d047d9ea4e15eb6e0e84c25acbb1e427d7ffce5eee890adddc8f9b3f",
+      "replacement_pmids": [],
+      "resolution_summary": "Abstract (Anisimov et al., 2003 Biogerontology) reports a subcutaneous Epitalon study in female outbred Swiss-derived SHR mice (54 per group) observing no change in mean lifespan, body weight, or total tumor incidence alongside reported shifts in last-10% survivor lifespan, maximum lifespan, bone-marrow chromosome aberrations, and leukemia incidence. It contains zero mention of telomerase, telomere elongation, or cultured human fibroblasts and therefore does NOT substantiate row 57's recorded human-fibroblast telomerase claim. The likely intended single-group in vitro paper is Khavinson et al. (2003 Bull Exp Biol Med, PMID:12937682), logged strictly as an unreplicated E0 provenance cross-reference; curated_evidence.csv Epitalon rows 57-58 remain withheld at E0 pending owner review and independent multi-site mammalian replication.",
+      "scenario_hallmark": "telomere_attrition",
+      "source_row_line": 57,
+      "title": "Effect of Epitalon on biomarkers of aging, life span and spontaneous tumor incidence in female Swiss-derived SHR mice.",
+      "verdict": "does_not_substantiate",
+      "year": 2003
+    }
+  ],
+  "schema": "hallmark-evidence-dossiers/1",
+  "study_id": "hallmark-evidence-dossiers-2026-12-02"
+}
