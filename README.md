@@ -203,3 +203,19 @@ The fixed classifiers were tested against 2,910 qualified molecule–assay rows 
 The interactive dashboard repeats this qualification result beside its internal
 split metrics and generated-molecule gallery so surrogate probabilities are
 not mistaken for externally validated activity or evidence of rejuvenation.
+
+## Settlement-004 operations & longevity contribution
+
+This repository publishes a deterministic, pure-stdlib `settlement-004`
+`operations-contribution/2` artifact in
+[`examples/settlement-004/operations-contribution.json`](examples/settlement-004/operations-contribution.json)
+(emitted by `python3 -B src/atlas/settlement_004.py emit-settlement-004` and
+verified by `python3 -B src/atlas/settlement_004.py check`, or via
+`geroatlas emit-settlement-004` / `geroatlas check-settlement-004`). It maps
+the 57 active curated evidence rows and 2026-10-07 citation-audit findings onto
+the `settlement-004` hallmark vocabulary with conservative `evidence_depth`
+grading (withholding `E4_human_or_lifespan` and downgrading hallmarks with zero
+title-screened citations to `E0_hypothesis_or_slogan`). All task hours and
+cross-repo links are synthetic and illustrative; see
+[`docs/settlement-004.md`](docs/settlement-004.md) for pinned SHA-256 digests,
+reconciliation tables, and non-formulary boundaries.

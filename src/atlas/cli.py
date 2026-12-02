@@ -4,11 +4,12 @@ from __future__ import annotations
 
 import argparse
 import sys
-from typing import Sequence
+from collections.abc import Sequence
 
+from atlas import settlement_004
+from atlas.chembl_join import run_phase2_pipeline
 from atlas.lookup import main as lookup_main
 from atlas.pipeline import run_phase1_pipeline
-from atlas.chembl_join import run_phase2_pipeline
 from viz.dashboard import build_dashboard_html
 
 
@@ -51,6 +52,24 @@ def main(argv: Sequence[str] | None = None) -> int:
         help="Generate standalone interactive HTML dashboard",
     )
 
+    # Subcommand: emit-settlement-004
+    s04_emit = subparsers.add_parser(
+        "emit-settlement-004",
+        help="Emit canonical settlement-004 operations-contribution/2 JSON",
+    )
+    s04_emit.add_argument("--out", default=str(settlement_004.DEFAULT_OUT_PATH))
+    s04_emit.add_argument("--scenario", default=str(settlement_004.DEFAULT_SCENARIO_PATH))
+    s04_emit.add_argument("--repo-root", default=str(settlement_004.REPO_ROOT))
+
+    # Subcommand: check-settlement-004
+    s04_check = subparsers.add_parser(
+        "check-settlement-004",
+        help="Verify pinned settlement-004 scenario, contribution bytes, and repo source_refs",
+    )
+    s04_check.add_argument("--out", default=str(settlement_004.DEFAULT_OUT_PATH))
+    s04_check.add_argument("--scenario", default=str(settlement_004.DEFAULT_SCENARIO_PATH))
+    s04_check.add_argument("--repo-root", default=str(settlement_004.REPO_ROOT))
+
     args = parser.parse_args(argv)
 
     if args.command == "lookup":
@@ -77,6 +96,20 @@ def main(argv: Sequence[str] | None = None) -> int:
     elif args.command == "dashboard":
         build_dashboard_html()
         return 0
+    elif args.command == "emit-settlement-004":
+        return settlement_004.main([
+            "emit-settlement-004",
+            "--out", args.out,
+            "--scenario", args.scenario,
+            "--repo-root", args.repo_root,
+        ])
+    elif args.command == "check-settlement-004":
+        return settlement_004.main([
+            "check",
+            "--out", args.out,
+            "--scenario", args.scenario,
+            "--repo-root", args.repo_root,
+        ])
     else:
         parser.print_help()
         return 1
