@@ -1,0 +1,88 @@
+{
+  "adata_reference": "geroscience_primary_non_cancer_fibroblast_reference_placeholder.h5ad",
+  "cell_context": {
+    "cell_type": "primary_human_dermal_fibroblast",
+    "donor_or_line_id": "geroscience-primary-non-cancer-comparator-panel",
+    "species": "Homo sapiens",
+    "tissue": "adult_human_dermis_and_adipose_explant_context"
+  },
+  "compounds": [
+    {
+      "chembl_id": "CHEMBL413",
+      "dose_uM": 0.1,
+      "name": "Rapamycin",
+      "role": "MTOR_CHEMBL2842_allosteric_reference_comparator",
+      "smiles": "C[C@@H]1CC[C@H]2C[C@@H](/C(=C/C=C/C=C/[C@H](C[C@H](C(=O)[C@@H]([C@@H](/C(=C/[C@H](C(=O)C[C@H](OC(=O)[C@@H]3CCCCN3C(=O)C(=O)[C@@]1(O2)O)[C@H](C)C[C@@H]4CC[C@H]([C@@H](C4)OC)O)C)/C)O)OC)C)C)/C)OC"
+    },
+    {
+      "chembl_id": "CHEMBL1421",
+      "dose_uM": 0.25,
+      "name": "Dasatinib",
+      "role": "SRC_CHEMBL2814_multi_kinase_promiscuity_comparator",
+      "smiles": "CC1=C(C(=CC=C1)Cl)NC(=O)C2=CN=C(S2)NC3=CC(=NC(=N3)C)N4CCN(CC4)CCO"
+    },
+    {
+      "chembl_id": "CHEMBL443684",
+      "dose_uM": 1.0,
+      "name": "Navitoclax",
+      "role": "BCL2_BCL2L1_senolysis_and_thrombocytopenia_boundary_comparator",
+      "smiles": "CC1(CCC(=C(C1)CN2CCN(CC2)C3=CC=C(C=C3)C(=O)NS(=O)(=O)C4=CC(=C(C=C4)N[C@H](CCN5CCOCC5)CSC6=CC=CC=C6)S(=O)(=O)C(F)(F)F)C7=CC=C(C=C7)Cl)C"
+    },
+    {
+      "chembl_id": "CHEMBL1431",
+      "dose_uM": 100.0,
+      "name": "Metformin",
+      "role": "PRKAA1_AMPK_complex_I_comparator",
+      "smiles": "CN(C)C(=N)N=C(N)N"
+    },
+    {
+      "chembl_id": "CHEMBL19612",
+      "dose_uM": 50.0,
+      "name": "Spermidine",
+      "role": "EP300_macroautophagy_eIF5A_comparator",
+      "smiles": "C(CCNCCCN)CN"
+    },
+    {
+      "chembl_id": "CHEMBL575929",
+      "dose_uM": 10.0,
+      "name": "CHEMBL575929_scaffold_fp_control",
+      "role": "high_confidence_fp_negative_control_pchembl_5_22",
+      "smiles": "c1ccc(CN2CCC(n3ncc4c(N5CCOCC5)nc(-c5ccc6ncccc6c5)nc43)CC2)cc1"
+    },
+    {
+      "dose_uM": 0.0,
+      "name": "DMSO_vehicle_control",
+      "role": "vehicle_negative_control",
+      "smiles": "CS(=O)C"
+    }
+  ],
+  "genes": [
+    "BCL2",
+    "BCL2L1",
+    "CDKN1A",
+    "CDKN2A",
+    "EIF4EBP1",
+    "EP300",
+    "IL1A",
+    "IL6",
+    "MTOR",
+    "PRKAA1",
+    "RPS6KB1",
+    "SRC",
+    "TFEB",
+    "ULK1"
+  ],
+  "model": "tahoe-x1",
+  "model_variant": "Tx1-1B",
+  "negative_control_panel": [
+    "CHEMBL575929_scaffold_split_high_confidence_fp_control_pchembl_5_22_prob_0_9997",
+    "primary_non_cancer_human_fibroblast_domain_shift_audit_vs_Tahoe100M_cancer_lines",
+    "DMSO_vehicle_null_and_general_cytotoxicity_vs_selective_senolysis_comparator",
+    "chembl_external_2026_10_04_holdout_recalibration_and_tanimoto_abstention_guard"
+  ],
+  "notes": "Strictly in_silico_or_synthetic_only Tahoe-x1 dry-run intake fixture anchored read-only to unmodified data/curated/curated_evidence.csv targets (MTOR/CHEMBL2842 Rapamycin, SRC Dasatinib, BCL2 Navitoclax, PRKAA1 Metformin, EP300 Spermidine) plus canonical CHEMBL575929 high-confidence false-positive negative control. Wet-lab validation required; never writes back to curated_evidence.csv or promotes any hallmark grade; not a formulary, wet-lab protocol, or clinical guide.",
+  "request_id": "geroscience-tahoe-x1-intake-v1",
+  "return_gene_embeddings": true,
+  "schema_version": "tahoe-x1-request/1",
+  "target_repo": "geroscience-compound-atlas"
+}

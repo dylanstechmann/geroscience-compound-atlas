@@ -1,0 +1,48 @@
+{
+  "candidate_ligands": [
+    {
+      "chembl_id": "CHEMBL413",
+      "id": "rapamycin_mtor_reference",
+      "name": "Rapamycin",
+      "role": "known_active_allosteric_FRB_reference",
+      "smiles": "C[C@@H]1CC[C@H]2C[C@@H](/C(=C/C=C/C=C/[C@H](C[C@H](C(=O)[C@@H]([C@@H](/C(=C/[C@H](C(=O)C[C@H](OC(=O)[C@@H]3CCCCN3C(=O)C(=O)[C@@]1(O2)O)[C@H](C)C[C@@H]4CC[C@H]([C@@H](C4)OC)O)C)/C)O)OC)C)C)/C)OC"
+    },
+    {
+      "chembl_id": "CHEMBL575929",
+      "id": "chembl575929_fp_negative_control",
+      "name": "CHEMBL575929 high-confidence FP negative control",
+      "role": "known_inactive_scaffold_split_fp_control_pchembl_5_22",
+      "smiles": "c1ccc(CN2CCC(n3ncc4c(N5CCOCC5)nc(-c5ccc6ncccc6c5)nc43)CC2)cc1"
+    },
+    {
+      "chembl_id": "CHEMBL1431",
+      "id": "metformin_prkaa1_non_mtor_control",
+      "name": "Metformin",
+      "role": "non_mtor_PRKAA1_off_target_negative_comparator",
+      "smiles": "CN(C)C(=N)N=C(N)N"
+    },
+    {
+      "chembl_id": "CHEMBL19612",
+      "id": "spermidine_ep300_non_mtor_control",
+      "name": "Spermidine",
+      "role": "non_mtor_EP300_polyamine_negative_comparator",
+      "smiles": "C(CCNCCCN)CN"
+    }
+  ],
+  "hub_model": "lula-2",
+  "model": "omtx-hosted-bio",
+  "negative_control_panel": [
+    "CHEMBL575929_high_confidence_fp_known_inactive_scaffold_control_pchembl_5_22",
+    "PAINS_and_reactive_aggregator_filter_verification_before_any_ranking",
+    "chembl_external_2026_10_04_recalibration_abstention_guard_scores_not_measured_IC50",
+    "OMTX_commercial_API_terms_retention_and_cost_review_required_before_live_call"
+  ],
+  "notes": "Strictly in_silico_or_synthetic_only OMTX /v2/hub/lula-2/start dry-run intake fixture anchored to CHEMBL2842 human mTOR FRB reference fragment (UniProt P42345) with curated Rapamycin reference, canonical CHEMBL575929 high-confidence false-positive negative control (predicted_prob=0.9997, true_pchembl=5.22), and non-mTOR curated comparators (Metformin/PRKAA1, Spermidine/EP300). Opt-in HTTPS execution only via regen omtx; scores do not establish binding or efficacy.",
+  "poll_timeout_seconds": 120,
+  "protein_sequence": "EMWHEGLEEASRLYFGERNVKGMFEVLEPLHAMMERGPQTLKETSFNQAYGRDLMEAQEWCRKYMKSGNVKDLTQAWDLYYHVFRRISK",
+  "request_id": "geroscience-omtx-mtor-lula-intake-v1",
+  "schema_version": "omtx-screen-request/1",
+  "target_chembl_id": "CHEMBL2842",
+  "target_name": "Human mTOR FRB reference fragment (CHEMBL2842 / UniProt P42345)",
+  "target_repo": "geroscience-compound-atlas"
+}

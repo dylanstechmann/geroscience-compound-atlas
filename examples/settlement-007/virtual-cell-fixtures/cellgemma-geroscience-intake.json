@@ -1,0 +1,43 @@
+{
+  "cell_context": {
+    "cell_type": "primary_human_dermal_fibroblast",
+    "donor_or_line_id": "geroscience-primary-non-cancer-comparator-panel",
+    "species": "Homo sapiens",
+    "tissue": "adult_human_dermis_and_adipose_explant_context"
+  },
+  "decoder_dataset": "geroscience_primary_fibroblast_expression_decoder_placeholder",
+  "dose_or_condition": "0.1 uM synthetic in_silico_or_synthetic_only screening comparator vs DMSO vehicle (24h; no wet-lab protocol)",
+  "genes": [
+    "BCL2",
+    "BCL2L1",
+    "CCL2",
+    "CDKN1A",
+    "CDKN2A",
+    "CXCL8",
+    "EIF4EBP1",
+    "EP300",
+    "IL1A",
+    "IL6",
+    "LMNB1",
+    "MKI67",
+    "MTOR",
+    "PRKAA1",
+    "RPS6KB1",
+    "SRC",
+    "TFEB",
+    "ULK1"
+  ],
+  "model": "google/cellgemma-e4b",
+  "negative_control_panel": [
+    "CHEMBL575929_high_confidence_fp_inactive_comparator_pchembl_5_22",
+    "DMSO_vehicle_unperturbed_primary_human_fibroblast_baseline",
+    "non_senescent_inflammatory_specificity_control_CCL2_CXCL8_IL6_vs_CDKN1A_CDKN2A",
+    "chembl_external_2026_10_04_holdout_calibration_failure_boundary"
+  ],
+  "notes": "Strictly in_silico_or_synthetic_only CellGemma perturbation intake fixture anchored read-only to unmodified data/curated/curated_evidence.csv pathways (MTOR/CHEMBL2842 Rapamycin, SRC Dasatinib, BCL2 Navitoclax, PRKAA1 Metformin, EP300 Spermidine) and paired with CHEMBL575929 false-positive and inflammatory specificity controls. Wet-lab validation required; never elevates atlas hallmark grades or authorizes clinical or therapeutic use.",
+  "perturbation_label": "rapamycin_mtor_chembl2842_in_silico_intake",
+  "perturbation_type": "small_molecule",
+  "request_id": "geroscience-cellgemma-intake-v1",
+  "schema_version": "cellgemma-perturbation-request/1",
+  "target_repo": "geroscience-compound-atlas"
+}

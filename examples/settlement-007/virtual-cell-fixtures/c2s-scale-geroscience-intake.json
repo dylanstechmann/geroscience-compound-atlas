@@ -1,0 +1,42 @@
+{
+  "cell_context": {
+    "cell_type": "primary_human_dermal_fibroblast",
+    "donor_or_line_id": "geroscience-primary-non-cancer-comparator-panel",
+    "species": "Homo sapiens",
+    "tissue": "adult_human_dermis_and_adipose_explant_context"
+  },
+  "cell_sentence": [
+    "MTOR",
+    "RPS6KB1",
+    "EIF4EBP1",
+    "ULK1",
+    "TFEB",
+    "PRKAA1",
+    "EP300",
+    "SRC",
+    "BCL2",
+    "BCL2L1",
+    "CDKN1A",
+    "CDKN2A",
+    "IL1A",
+    "IL6",
+    "LMNB1",
+    "MKI67"
+  ],
+  "max_new_tokens": 128,
+  "model": "c2s-scale",
+  "model_variant": "C2S-Scale-Gemma-2-2B",
+  "negative_control_panel": [
+    "gene_rank_shuffled_cell_sentence_null_prompt_test",
+    "CHEMBL575929_known_inactive_mtor_calibration_trap_boundary_check",
+    "non_senescent_inflammatory_IL1A_IL6_vs_cell_cycle_arrest_CDKN1A_CDKN2A_separation",
+    "donor_grouped_held_out_evaluation_and_prompt_paraphrase_stability"
+  ],
+  "notes": "Strictly in_silico_or_synthetic_only C2S-Scale dry-run cell-sentence intake fixture anchored read-only to curated atlas target pathways (MTOR, SRC, BCL2, PRKAA1, EP300) and senescence-specificity boundary markers. Generated text or predicted gene ranks never elevate curated hallmark grades and require wet-lab replication; review Apache-2.0 / Gemma Terms of Use prior to any live run.",
+  "prompt_template": "Predict rank-ordered transcriptional perturbation shifts across curated MTOR, PRKAA1, EP300, SRC, and BCL2 pathway genes in primary human dermal fibroblasts while separating inflammatory cytokine activation (IL1A/IL6) from cell-cycle arrest markers (CDKN1A/CDKN2A), and state uncertainty explicitly.",
+  "request_id": "geroscience-c2s-scale-intake-v1",
+  "schema_version": "c2s-scale-request/1",
+  "target_repo": "geroscience-compound-atlas",
+  "task": "perturbation_prediction",
+  "top_k_genes": 20
+}
